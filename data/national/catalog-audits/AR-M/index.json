@@ -2,19 +2,43 @@
   "schemaVersion": 1,
   "format": "ndjson",
   "complete": true,
-  "records": 3052,
-  "bytes": 339582,
+  "records": 82847,
+  "bytes": 8809363,
   "context": {
     "province": "AR-M",
-    "generatedAt": "2026-11-28T00:38:47.623Z",
+    "generatedAt": "2026-11-28T22:55:03.586Z",
     "catalogPolicyVersion": "2026-11-02.marcas-abreviadas.1"
   },
   "parts": [
     {
       "file": "part-000001.ndjson",
-      "records": 3052,
-      "bytes": 339582,
-      "sha256": "c172a01e441a358fe41bb0f9559d557ed28f5742a4cc01d7667e4dc2de9bdf96"
+      "records": 18840,
+      "bytes": 1999929,
+      "sha256": "89fbae79bcab709d55d223df853e0a3c432c0bfe9cb9ea9da00ecb87dd4eabc7"
+    },
+    {
+      "file": "part-000002.ndjson",
+      "records": 18800,
+      "bytes": 1999969,
+      "sha256": "3c4799ae2a7996517c6ed97caa5b910578ce4c036f53797a2d4345d048c77dff"
+    },
+    {
+      "file": "part-000003.ndjson",
+      "records": 18855,
+      "bytes": 1999914,
+      "sha256": "bed04b842c3a2e2ce2b5639932b89b81ad17032d5fddc8ca7ca267204761fbb3"
+    },
+    {
+      "file": "part-000004.ndjson",
+      "records": 18854,
+      "bytes": 1999904,
+      "sha256": "0a10679b09092233af3a86d030058ce79359db99165b2e7164061a3bd7998bf5"
+    },
+    {
+      "file": "part-000005.ndjson",
+      "records": 7498,
+      "bytes": 809647,
+      "sha256": "a7a74c56983ab3afedd87e888eec0c5224c91a32faaa745b9dbb343f2dcddbc0"
     }
   ]
 }

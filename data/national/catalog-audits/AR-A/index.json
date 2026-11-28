@@ -2,19 +2,25 @@
   "schemaVersion": 1,
   "format": "ndjson",
   "complete": true,
-  "records": 3387,
-  "bytes": 384170,
+  "records": 28065,
+  "bytes": 3000204,
   "context": {
     "province": "AR-A",
-    "generatedAt": "2026-11-28T00:38:47.623Z",
+    "generatedAt": "2026-11-28T22:55:03.586Z",
     "catalogPolicyVersion": "2026-11-02.marcas-abreviadas.1"
   },
   "parts": [
     {
       "file": "part-000001.ndjson",
-      "records": 3387,
-      "bytes": 384170,
-      "sha256": "0ac73b12d8c6e8ded25ab5ed755b23a3289ef4f3636acf92d6e20b994c91524a"
+      "records": 18715,
+      "bytes": 1999896,
+      "sha256": "9a2ce031a13a28eca686f29d90c5cf2298ff47ed11fe55793cce984f86940f65"
+    },
+    {
+      "file": "part-000002.ndjson",
+      "records": 9350,
+      "bytes": 1000308,
+      "sha256": "c9eb17c0a6d0c0bf3aa9e28c2947d29531827a281d2cca655cba7c2a16e46773"
     }
   ]
 }

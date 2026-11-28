@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-11-28T00:54:47.213Z",
+  "checkedAt": "2026-11-28T23:12:26.137Z",
   "source": "https://apis.datos.gob.ar/georef/api/provincias.geojson",
-  "rejectedCount": 51,
+  "rejectedCount": 53,
   "rejected": [
     {
       "externalId": "10|4|504",
@@ -164,19 +164,19 @@
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
-      "externalId": "10|3|172",
-      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
-      "locality": "Córdoba",
-      "latitude": -32.890284,
-      "longitude": -68.837131,
-      "reason": "coordinates_do_not_confirm_declared_province"
-    },
-    {
       "externalId": "10|3|222",
       "declaredProvince": "Ciudad Autónoma de Buenos Aires",
       "locality": "Córdoba",
       "latitude": -31.423396,
       "longitude": -64.179534,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
+      "externalId": "10|3|172",
+      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
+      "locality": "Córdoba",
+      "latitude": -32.890284,
+      "longitude": -68.837131,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
@@ -364,6 +364,14 @@
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
+      "externalId": "9|1|52",
+      "declaredProvince": "Buenos Aires",
+      "locality": "SAN CLEMENTE DEL TUYU",
+      "latitude": -36.3588,
+      "longitude": -56.7186,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
       "externalId": "13|1|150",
       "declaredProvince": "Buenos Aires",
       "locality": "San Telmo",
@@ -377,6 +385,14 @@
       "locality": "Vicente López",
       "latitude": -34.532302,
       "longitude": -58.468176,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
+      "externalId": "9|3|5277",
+      "declaredProvince": "Chubut",
+      "locality": "COMODORO RIVADAVIA",
+      "latitude": -45.8733,
+      "longitude": -67.4935,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
