@@ -2,61 +2,109 @@
   "schemaVersion": 1,
   "format": "ndjson",
   "complete": true,
-  "records": 137011,
-  "bytes": 14876777,
+  "records": 291728,
+  "bytes": 31529073,
   "context": {
     "province": "AR-C",
-    "generatedAt": "2026-11-28T22:55:03.586Z",
+    "generatedAt": "2026-11-29T23:15:41.962Z",
     "catalogPolicyVersion": "2026-11-02.marcas-abreviadas.1"
   },
   "parts": [
     {
       "file": "part-000001.ndjson",
-      "records": 17617,
-      "bytes": 1999966,
-      "sha256": "b32762f5ab33d30af578fa4826baa4c6d2fa694261a9979dcab5828b1c6b696c"
+      "records": 17616,
+      "bytes": 1999995,
+      "sha256": "c149ee1de9a8a0f263a1cd015d34e8c895b79e7de99962bce01d90a96eb6bf8c"
     },
     {
       "file": "part-000002.ndjson",
-      "records": 17056,
-      "bytes": 1999992,
-      "sha256": "c800bfdee57ac217413201e2e66cac7527e83bffb26f155187f5cd38c5037178"
+      "records": 17075,
+      "bytes": 1999945,
+      "sha256": "fe1fe4d546e1d2e3935e31f1b51ff3fae46d14c03e599cba8e25337485cd2e70"
     },
     {
       "file": "part-000003.ndjson",
-      "records": 18714,
-      "bytes": 1999979,
-      "sha256": "ba56cd2d9f99c5bb825e56d68ea7a29c5a23f4cb1d5566c5beb20fd4b6cce24d"
+      "records": 18727,
+      "bytes": 1999955,
+      "sha256": "683cbaaa7272f7c08fcd842ab55866dfc833d74f34f81a03dcecdbc88babf233"
     },
     {
       "file": "part-000004.ndjson",
-      "records": 19046,
-      "bytes": 1999969,
-      "sha256": "f0050ee7c1d7fbd4937c3da2e5cf80a6a2e5f6961ad72194d373f1ce74edb757"
+      "records": 18679,
+      "bytes": 1999997,
+      "sha256": "9ebb8f3018858488c2597e600dc1e7c64400066e024fac7a4458e1023160f13b"
     },
     {
       "file": "part-000005.ndjson",
-      "records": 18847,
-      "bytes": 1999950,
-      "sha256": "e852c484aebf89f2a4f612696b2cd897e854b9a4693c0b4da663543a00b283e1"
+      "records": 18678,
+      "bytes": 1999926,
+      "sha256": "7dab2e4df8b33a780b44ce7952d9fdb4e01037e8dd59be302162c63692bc5b69"
     },
     {
       "file": "part-000006.ndjson",
-      "records": 18930,
-      "bytes": 1999920,
-      "sha256": "72366ffbe364251634a5e546993b6cf610758705ebf2cb2a234a2a1028936459"
+      "records": 18556,
+      "bytes": 1999922,
+      "sha256": "5e28ce5e7885d3fa365bcc0f7c378966475a27148d4d5469232e6e2546acb257"
     },
     {
       "file": "part-000007.ndjson",
-      "records": 18937,
-      "bytes": 1999991,
-      "sha256": "bb3208c4952c66d2549c153586958ad1621b35f919d9f727f862d1c331e82f39"
+      "records": 18506,
+      "bytes": 1999920,
+      "sha256": "f38421537d571f4472f681258ef48a0a8ca8e01e9a3b55a9daa0fceac1dfc805"
     },
     {
       "file": "part-000008.ndjson",
-      "records": 7864,
-      "bytes": 877010,
-      "sha256": "6e6563a32965f10c8d47c58143130b7a665449ff0565921c0f5b56e351c0634c"
+      "records": 18506,
+      "bytes": 1999980,
+      "sha256": "3e6af19e6d7e248298a1355a8ab517a0481b57936f4ef9570b70fefc08ae22c1"
+    },
+    {
+      "file": "part-000009.ndjson",
+      "records": 18505,
+      "bytes": 1999896,
+      "sha256": "400d1ee0614be5f0bbcbbdc84f8c25eab5ba318721f2bd678e7a3f86e6ad270d"
+    },
+    {
+      "file": "part-000010.ndjson",
+      "records": 18507,
+      "bytes": 1999992,
+      "sha256": "d3fa035633cba87c0a4abaf71a8d0328693a8cf358bfc34fa22b1b465d0ec8fa"
+    },
+    {
+      "file": "part-000011.ndjson",
+      "records": 18714,
+      "bytes": 1999902,
+      "sha256": "05e26ecf715f25c60043e3bfea5a2630ae319970171f9d538ccdb15c095e7a61"
+    },
+    {
+      "file": "part-000012.ndjson",
+      "records": 18825,
+      "bytes": 1999995,
+      "sha256": "4b5893ade420dedb65cc774a452857921e9b752fc7d97cae2be18e16d9c7cfd0"
+    },
+    {
+      "file": "part-000013.ndjson",
+      "records": 19016,
+      "bytes": 1999956,
+      "sha256": "e2c6881aca9d797c048fd54d864c6cdf2dff1c83508aef58084e857879455786"
+    },
+    {
+      "file": "part-000014.ndjson",
+      "records": 18909,
+      "bytes": 1999989,
+      "sha256": "4b045d38edd527dce1c488d00a7e64895b841a79ecae69de60da734ba61f6b71"
+    },
+    {
+      "file": "part-000015.ndjson",
+      "records": 18849,
+      "bytes": 1999977,
+      "sha256": "47638cfe1cd9644519e15c6a791b361b5a937656ec3c3ff2e703a8842085c454"
+    },
+    {
+      "file": "part-000016.ndjson",
+      "records": 14060,
+      "bytes": 1529726,
+      "sha256": "2b2d04272f0a6c010284f49b8147e40ab5de158eb99d727abe6353d7f0d2e410"
     }
   ]
 }
