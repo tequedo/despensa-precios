@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T23:35:18.566Z",
+  "generatedAt": "2026-12-01T02:36:17.029Z",
   "scope": "Argentina; alcance sujeto a cada promoción",
   "rule": "Solo beneficios vigentes con porcentaje, días, vigencia, medio de pago, tope, alcance y exclusiones verificadas",
   "benefits": [
     {
-      "id": "mercado-pago-changomas-2026-11-01",
+      "id": "mercado-pago-changomas-2026-12-01",
       "provider": "Mercado Pago",
       "chain": "ChangoMás",
       "kind": "discount",
@@ -16,8 +16,8 @@
       "dayLabels": [
         "martes"
       ],
-      "validFrom": "2026-11-01",
-      "validTo": "2026-11-30",
+      "validFrom": "2026-12-01",
+      "validTo": "2026-12-31",
       "minimumPurchase": null,
       "capAmount": null,
       "capRule": "Sin tope",
@@ -58,15 +58,15 @@
       "exclusionsVerified": true,
       "accumulable": false,
       "sourceUrl": "https://www.masonline.com.ar/promociones-bancarias",
-      "checkedAt": "2026-11-29T23:35:18.566Z",
-      "termsHash": "9486e06c790ee11e23ecc2fc8461e3def944999bff19fe07894e7ecbfd437b58",
+      "checkedAt": "2026-12-01T02:36:17.029Z",
+      "termsHash": "f77634f0d87f94de94042fe846171a3bd76fc9929d29d3946958c20e5bde24ca",
       "status": "verified",
       "calculationEligible": false,
       "calculationBlockedReason": "Tiene exclusiones por categoría y marca; todavía no se puede validar cada renglón de la canasta de forma exacta.",
       "reasons": [],
       "sourceRecordId": "f5296ce0-dffe-11ef-b37f-87fa2b74005f",
       "sourceActiveFrom": "2026-10-01T00:00:00+00:00",
-      "sourceActiveTo": "2026-12-01T00:00:00+00:00"
+      "sourceActiveTo": "2027-01-01T00:00:00+00:00"
     }
   ]
 }
