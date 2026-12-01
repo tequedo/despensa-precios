@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-11-29T23:53:40.905Z",
+  "checkedAt": "2026-12-01T08:33:46.779Z",
   "outcome": "success",
   "status": "replica_integrity_checked",
   "sourceType": "replica",
-  "sourceModified": "2026-11-29T16:18:44.856Z",
+  "sourceModified": "2026-11-30T16:19:10.191Z",
   "priceDate": null,
   "dateBasis": null,
   "selection": {
@@ -12,21 +12,21 @@
     "attempts": [
       {
         "source": "official",
-        "startedAt": "2026-11-29T23:15:41.962Z",
+        "startedAt": "2026-12-01T07:51:21.682Z",
         "status": "failed",
         "error": "Descarga SEPA: HTTP 403 (datos.produccion.gob.ar)",
         "phase": "official_metadata_before",
         "http": {
           "status": 403,
           "host": "datos.produccion.gob.ar",
-          "requestId": "6b42f98c8cc4b1de650667b9d23c1ef4",
+          "requestId": "3fe58a1e0f77782386efb199ae135f6a",
           "protection": "BunkerWeb",
           "accessDenied": true
         }
       },
       {
         "source": "official-daily",
-        "startedAt": "2026-11-29T23:15:43.324Z",
+        "startedAt": "2026-12-01T07:51:22.788Z",
         "status": "failed",
         "error": "Descarga SEPA: HTTP 403 (datos.produccion.gob.ar)",
         "phase": "official_daily_archive",
@@ -34,16 +34,16 @@
         "http": {
           "status": 403,
           "host": "datos.produccion.gob.ar",
-          "requestId": "31e1bc99c0231160517915f1ea9639cb",
+          "requestId": "7693b332d39b5ce9a60c420b459e0ffa",
           "protection": "BunkerWeb",
           "accessDenied": true
         }
       },
       {
         "source": "replica",
-        "startedAt": "2026-11-29T23:15:43.526Z",
+        "startedAt": "2026-12-01T07:51:22.974Z",
         "status": "replica_integrity_checked",
-        "sourceModified": "2026-11-29T16:18:44.856Z"
+        "sourceModified": "2026-11-30T16:19:10.191Z"
       }
     ]
   },

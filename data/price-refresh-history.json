@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T23:53:40.906Z",
+  "checkedAt": "2026-12-01T08:33:46.780Z",
   "latestAttempt": {
-    "day": "2026-11-29",
-    "checkedAt": "2026-11-29T23:53:40.906Z",
+    "day": "2026-12-01",
+    "checkedAt": "2026-12-01T08:33:46.780Z",
     "confirmed": false,
-    "sourceDate": "2026-11-29",
+    "sourceDate": "2026-11-30",
     "sourceType": "replica",
-    "revisionId": "0f7aeb56-9ef9-4598-b324-14c25820f2f5",
-    "appGeneration": "2026-11-28T22:55:03.586Z",
-    "runUrl": "https://github.com/tequedo/despensa-precios/actions/runs/46322139697",
-    "jurisdictionsWithCurrentPrices": 24,
-    "physicalStores": 2828,
-    "changomasBranchesConfirmed": 2,
+    "revisionId": "f0d50f34-01cf-4de7-9d46-a4cf29a0b380",
+    "appGeneration": "2026-12-01T07:51:21.682Z",
+    "runUrl": "https://github.com/tequedo/despensa-precios/actions/runs/46601493522",
+    "jurisdictionsWithCurrentPrices": 0,
+    "physicalStores": 2731,
+    "changomasBranchesConfirmed": 0,
     "independentlyComparedWithOfficial": false
   },
   "twoConsecutiveDaysConfirmed": false,
@@ -23,20 +23,6 @@
   "stabilizationComplete": false,
   "officialChannelRestored": false,
   "days": [
-    {
-      "day": "2026-11-15",
-      "checkedAt": "2026-11-15T21:59:21.882Z",
-      "confirmed": false,
-      "sourceDate": "2026-11-15",
-      "sourceType": "official_original",
-      "revisionId": "9cc0d2b2-1ecb-4a9c-9bce-2f779ac868f6",
-      "appGeneration": "2026-11-14T21:39:09.198Z",
-      "runUrl": "https://github.com/tequedo/despensa-precios/actions/runs/43766347028",
-      "jurisdictionsWithCurrentPrices": 0,
-      "physicalStores": 2893,
-      "changomasBranchesConfirmed": 0,
-      "independentlyComparedWithOfficial": false
-    },
     {
       "day": "2026-11-16",
       "checkedAt": "2026-11-17T00:58:06.511Z",
@@ -217,6 +203,20 @@
       "jurisdictionsWithCurrentPrices": 24,
       "physicalStores": 2828,
       "changomasBranchesConfirmed": 2,
+      "independentlyComparedWithOfficial": false
+    },
+    {
+      "day": "2026-12-01",
+      "checkedAt": "2026-12-01T08:33:46.780Z",
+      "confirmed": false,
+      "sourceDate": "2026-11-30",
+      "sourceType": "replica",
+      "revisionId": "f0d50f34-01cf-4de7-9d46-a4cf29a0b380",
+      "appGeneration": "2026-12-01T07:51:21.682Z",
+      "runUrl": "https://github.com/tequedo/despensa-precios/actions/runs/46601493522",
+      "jurisdictionsWithCurrentPrices": 0,
+      "physicalStores": 2731,
+      "changomasBranchesConfirmed": 0,
       "independentlyComparedWithOfficial": false
     }
   ]
