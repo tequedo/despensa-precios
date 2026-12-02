@@ -1,11 +1,23 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T12:08:28.749Z",
-  "status": "replica_integrity_checked",
-  "sourceType": "replica",
+  "checkedAt": "2026-12-02T14:34:28.491Z",
+  "status": "official_original_integrity_checked",
+  "sourceType": "official_original",
+  "authenticity": "official_https_download",
   "originalComparison": {
     "status": "not_performed",
-    "reason": "No se obtuvo un original por un canal oficial independiente"
+    "reason": "No se solicitó comparar una réplica"
+  },
+  "phase": "complete",
+  "metadata": {
+    "url": "https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios",
+    "startedAt": "2026-12-02T14:34:28.491Z",
+    "fetchedAt": "2026-12-02T14:34:29.509Z",
+    "bytes": 11378,
+    "sha256": "482a235b702aaa43e6ba8d6c9c5764be5ffe013e56ea382bd8a3ed3e205df0ef",
+    "status": 200,
+    "etag": null,
+    "lastModified": null
   },
   "officialResource": {
     "mimetype": "application/zip",
@@ -29,30 +41,31 @@
     "resource_type": "file.upload",
     "size": 319864174
   },
-  "replica": {
-    "id": "9dc06241-cc83-44f4-8e25-c9b1636b8bc8-revID-76fcf8ef-0f70-4acb-91a7-0f42dd8dd4fc",
-    "warnings": "",
-    "name": "9dc06241-cc83-44f4-8e25-c9b1636b8bc8-revID-76fcf8ef-0f70-4acb-91a7-0f42dd8dd4fc-sepa_martes.zip-repackaged.tar.zst",
-    "link": "https://f004.backblazeb2.com/file/precios-justos-datasets/9dc06241-cc83-44f4-8e25-c9b1636b8bc8-revID-76fcf8ef-0f70-4acb-91a7-0f42dd8dd4fc-sepa_martes.zip-repackaged.tar.zst",
-    "firstSeenAt": "2026-12-01T16:37:58.153Z"
+  "download": {
+    "url": "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/9dc06241-cc83-44f4-8e25-c9b1636b8bc8/download/sepa_martes.zip",
+    "startedAt": "2026-12-02T14:34:29.517Z",
+    "fetchedAt": "2026-12-02T14:34:48.908Z",
+    "bytes": 319864174,
+    "sha256": "7e2b5065e33cf2fea6a2721e38f0eaba2f603cc38e4ee14d928119543ecdba44",
+    "status": 200,
+    "etag": "\"1796141970.75-319864174\"",
+    "lastModified": "Tue, 01 Dec 2026 16:19:30 GMT"
   },
-  "metadata": {
-    "url": "https://raw.githubusercontent.com/catdevnull/sepa-precios-metadata/main/dataset-info.json",
-    "sha256": "5052a2b17cd8aebfe3be565e6e3c1c8e355f363ce04aeb95b8db882b35445285",
-    "fetchedAt": "2026-12-02T12:08:28.856Z",
-    "etag": "W/\"39d85f650988da2f98a0234114558d0f28259b39f56da8bcf764d9bb991db114\""
+  "downloadedAt": "2026-12-02T14:34:48.908Z",
+  "metadataAfter": {
+    "url": "https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios",
+    "startedAt": "2026-12-02T14:34:48.913Z",
+    "fetchedAt": "2026-12-02T14:34:49.143Z",
+    "bytes": 11378,
+    "sha256": "482a235b702aaa43e6ba8d6c9c5764be5ffe013e56ea382bd8a3ed3e205df0ef",
+    "status": 200,
+    "etag": null,
+    "lastModified": null
   },
-  "index": {
-    "url": "https://raw.githubusercontent.com/catdevnull/sepa-precios-metadata/main/index.json",
-    "sha256": "e558ee56622199adc37aadd0e63e537e9096697ba3432c8f0d31b6cc5453735a",
-    "fetchedAt": "2026-12-02T12:08:28.953Z",
-    "etag": "W/\"1607a32bb4360626567068c26a84c533d460a7944d61bfb7ea41988f32700861\""
-  },
-  "downloadedAt": "2026-12-02T12:08:31.911Z",
   "archive": {
-    "bytes": 65156685,
-    "sha256": "9cad655a799f0eb7a6369301215231d4fbf00c4ff968fc40804ff30d55798749",
-    "format": "tar.zst"
+    "bytes": 319864174,
+    "sha256": "7e2b5065e33cf2fea6a2721e38f0eaba2f603cc38e4ee14d928119543ecdba44",
+    "format": "zip"
   },
   "payload": {
     "algorithm": "sha256-json-manifest-v1",
@@ -326,45 +339,14 @@
       "sha256": "27e59449f0374d91851b3927d0cfe44a98be64c27fd40ef7479b559fb27ea259"
     }
   ],
-  "embeddedMetadataSha256": "5052a2b17cd8aebfe3be565e6e3c1c8e355f363ce04aeb95b8db882b35445285",
-  "authenticity": "not_independently_verified",
   "selection": {
     "mode": "auto",
-    "selected": "replica",
+    "selected": "official",
     "attempts": [
       {
         "source": "official",
-        "startedAt": "2026-12-02T12:08:27.697Z",
-        "status": "failed",
-        "error": "Descarga SEPA: HTTP 403 (datos.produccion.gob.ar)",
-        "phase": "official_metadata_before",
-        "http": {
-          "status": 403,
-          "host": "datos.produccion.gob.ar",
-          "requestId": "3f4d05bfeb5d95a0cb245cc9475d8b7b",
-          "protection": "BunkerWeb",
-          "accessDenied": true
-        }
-      },
-      {
-        "source": "official-daily",
-        "startedAt": "2026-12-02T12:08:28.580Z",
-        "status": "failed",
-        "error": "Descarga SEPA: HTTP 403 (datos.produccion.gob.ar)",
-        "phase": "official_daily_archive",
-        "sourceModified": null,
-        "http": {
-          "status": 403,
-          "host": "datos.produccion.gob.ar",
-          "requestId": "6cfe625cd94c3689a66fb4ddf8297c2c",
-          "protection": "BunkerWeb",
-          "accessDenied": true
-        }
-      },
-      {
-        "source": "replica",
-        "startedAt": "2026-12-02T12:08:28.749Z",
-        "status": "replica_integrity_checked",
+        "startedAt": "2026-12-02T14:34:28.491Z",
+        "status": "official_original_integrity_checked",
         "sourceModified": "2026-12-01T16:19:30.355Z"
       }
     ]
