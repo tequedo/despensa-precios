@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-01T08:17:13.747Z",
+  "checkedAt": "2026-12-02T12:45:17.865Z",
   "source": "https://apis.datos.gob.ar/georef/api/provincias.geojson",
-  "rejectedCount": 52,
+  "rejectedCount": 54,
   "rejected": [
     {
       "externalId": "10|4|504",
@@ -124,6 +124,14 @@
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
+      "externalId": "10|3|6001",
+      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
+      "locality": "Córdoba",
+      "latitude": -31.406959,
+      "longitude": -64.22427,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
       "externalId": "10|3|867",
       "declaredProvince": "Ciudad Autónoma de Buenos Aires",
       "locality": "Córdoba",
@@ -153,14 +161,6 @@
       "locality": "Córdoba",
       "latitude": -31.386371,
       "longitude": -64.227571,
-      "reason": "coordinates_do_not_confirm_declared_province"
-    },
-    {
-      "externalId": "10|3|6001",
-      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
-      "locality": "Córdoba",
-      "latitude": -31.406959,
-      "longitude": -64.22427,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
@@ -340,6 +340,14 @@
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
+      "externalId": "13|1|153",
+      "declaredProvince": "Buenos Aires",
+      "locality": "Caballito",
+      "latitude": -34.62125803467796,
+      "longitude": -58.42812344948098,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
       "externalId": "10|4|67",
       "declaredProvince": "Buenos Aires",
       "locality": "La Pampa",
@@ -369,6 +377,14 @@
       "locality": "SAN CLEMENTE DEL TUYU",
       "latitude": -36.3588,
       "longitude": -56.7186,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
+      "externalId": "13|1|150",
+      "declaredProvince": "Buenos Aires",
+      "locality": "San Telmo",
+      "latitude": -34.61728228903599,
+      "longitude": -58.37245775640857,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
