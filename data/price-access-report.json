@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-09T12:22:46.478Z",
+  "checkedAt": "2026-12-09T15:32:17.623Z",
   "completed": false,
   "freshTestProfile": true,
   "priceRefreshRestored": false,
@@ -8,13 +8,13 @@
     {
       "code": "AR-C",
       "name": "Ciudad Autónoma de Buenos Aires",
-      "catalogueStores": 967,
-      "catalogueLocalityLabels": 47,
+      "catalogueStores": 932,
+      "catalogueLocalityLabels": 37,
       "catalogueSourceDates": [
         "2026-12-07",
         "2026-12-08"
       ],
-      "catalogueWithinAgeLimit": 967,
+      "catalogueWithinAgeLimit": 932,
       "httpStatus": 503,
       "appSourceStatus": null,
       "appLastPriceDate": null,
@@ -26,13 +26,13 @@
     {
       "code": "AR-B",
       "name": "Buenos Aires",
-      "catalogueStores": 873,
-      "catalogueLocalityLabels": 239,
+      "catalogueStores": 860,
+      "catalogueLocalityLabels": 232,
       "catalogueSourceDates": [
         "2026-12-07",
         "2026-12-08"
       ],
-      "catalogueWithinAgeLimit": 873,
+      "catalogueWithinAgeLimit": 860,
       "httpStatus": 503,
       "appSourceStatus": null,
       "appLastPriceDate": null,
@@ -78,12 +78,12 @@
     {
       "code": "AR-U",
       "name": "Chubut",
-      "catalogueStores": 45,
+      "catalogueStores": 44,
       "catalogueLocalityLabels": 14,
       "catalogueSourceDates": [
         "2026-12-08"
       ],
-      "catalogueWithinAgeLimit": 45,
+      "catalogueWithinAgeLimit": 44,
       "httpStatus": 503,
       "appSourceStatus": null,
       "appLastPriceDate": null,
@@ -284,12 +284,12 @@
     {
       "code": "AR-A",
       "name": "Salta",
-      "catalogueStores": 49,
-      "catalogueLocalityLabels": 11,
+      "catalogueStores": 46,
+      "catalogueLocalityLabels": 8,
       "catalogueSourceDates": [
         "2026-12-08"
       ],
-      "catalogueWithinAgeLimit": 49,
+      "catalogueWithinAgeLimit": 46,
       "httpStatus": 503,
       "appSourceStatus": null,
       "appLastPriceDate": null,
@@ -352,12 +352,12 @@
     {
       "code": "AR-S",
       "name": "Santa Fe",
-      "catalogueStores": 46,
-      "catalogueLocalityLabels": 18,
+      "catalogueStores": 45,
+      "catalogueLocalityLabels": 17,
       "catalogueSourceDates": [
         "2026-12-08"
       ],
-      "catalogueWithinAgeLimit": 46,
+      "catalogueWithinAgeLimit": 45,
       "httpStatus": 503,
       "appSourceStatus": null,
       "appLastPriceDate": null,
@@ -428,10 +428,10 @@
       "controlPresent": true,
       "sourceWithinAgeLimit": true,
       "unfilteredHttpStatus": 200,
-      "filteredHttpStatus": 503,
-      "filteredQuotes": 0,
-      "exactSourceMatches": 0,
-      "reason": "pending_verification",
+      "filteredHttpStatus": 200,
+      "filteredQuotes": 1,
+      "exactSourceMatches": 1,
+      "reason": "visible",
       "currentDayQuoteConfirmed": false
     },
     {
@@ -443,10 +443,10 @@
       "controlPresent": true,
       "sourceWithinAgeLimit": true,
       "unfilteredHttpStatus": 200,
-      "filteredHttpStatus": 503,
-      "filteredQuotes": 0,
-      "exactSourceMatches": 0,
-      "reason": "pending_verification",
+      "filteredHttpStatus": 200,
+      "filteredQuotes": 1,
+      "exactSourceMatches": 1,
+      "reason": "visible",
       "currentDayQuoteConfirmed": false
     },
     {
@@ -458,19 +458,19 @@
       "controlPresent": true,
       "sourceWithinAgeLimit": true,
       "unfilteredHttpStatus": 200,
-      "filteredHttpStatus": 503,
-      "filteredQuotes": 0,
-      "exactSourceMatches": 0,
-      "reason": "pending_verification",
+      "filteredHttpStatus": 200,
+      "filteredQuotes": 1,
+      "exactSourceMatches": 1,
+      "reason": "visible",
       "currentDayQuoteConfirmed": false
     }
   ],
   "unfiltered": {
     "httpStatus": 200,
-    "quotes": 0,
-    "sourceStatus": "stale",
-    "lastPriceDate": "2026-12-05",
-    "availableStores": 0,
-    "generation": "2026-12-05T23:23:16.584Z"
+    "quotes": 11,
+    "sourceStatus": "delayed",
+    "lastPriceDate": "2026-12-08",
+    "availableStores": 14,
+    "generation": "2026-12-09T14:43:13.507Z"
   }
 }
