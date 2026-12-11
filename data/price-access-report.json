@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-10T07:53:51.775Z",
-  "completed": false,
+  "checkedAt": "2026-12-11T09:15:53.592Z",
+  "completed": true,
   "freshTestProfile": true,
   "priceRefreshRestored": false,
   "provinces": [
     {
       "code": "AR-C",
       "name": "Ciudad Autónoma de Buenos Aires",
-      "catalogueStores": 1111,
+      "catalogueStores": 932,
       "catalogueLocalityLabels": 37,
       "catalogueSourceDates": [
-        "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 1111,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 932,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 932,
+      "appCoveredLocalities": 49,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-B",
       "name": "Buenos Aires",
-      "catalogueStores": 934,
-      "catalogueLocalityLabels": 261,
+      "catalogueStores": 889,
+      "catalogueLocalityLabels": 242,
       "catalogueSourceDates": [
-        "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 934,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 889,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 889,
+      "appCoveredLocalities": 861,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-K",
@@ -47,68 +47,68 @@
       "catalogueStores": 8,
       "catalogueLocalityLabels": 4,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
       "catalogueWithinAgeLimit": 8,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 8,
+      "appCoveredLocalities": 64,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-H",
       "name": "Chaco",
-      "catalogueStores": 13,
-      "catalogueLocalityLabels": 3,
+      "catalogueStores": 5,
+      "catalogueLocalityLabels": 2,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 13,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 5,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 5,
+      "appCoveredLocalities": 16,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-U",
       "name": "Chubut",
-      "catalogueStores": 45,
+      "catalogueStores": 44,
       "catalogueLocalityLabels": 14,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 45,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 44,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 44,
+      "appCoveredLocalities": 51,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-X",
       "name": "Córdoba",
-      "catalogueStores": 175,
-      "catalogueLocalityLabels": 40,
+      "catalogueStores": 127,
+      "catalogueLocalityLabels": 38,
       "catalogueSourceDates": [
-        "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 175,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 127,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 127,
+      "appCoveredLocalities": 347,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-W",
@@ -116,134 +116,135 @@
       "catalogueStores": 24,
       "catalogueLocalityLabels": 6,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
       "catalogueWithinAgeLimit": 24,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 24,
+      "appCoveredLocalities": 51,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-E",
       "name": "Entre Ríos",
-      "catalogueStores": 89,
-      "catalogueLocalityLabels": 10,
+      "catalogueStores": 88,
+      "catalogueLocalityLabels": 12,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 89,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 88,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 88,
+      "appCoveredLocalities": 176,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-P",
       "name": "Formosa",
-      "catalogueStores": 6,
+      "catalogueStores": 5,
       "catalogueLocalityLabels": 3,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 6,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 5,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 5,
+      "appCoveredLocalities": 12,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-Y",
       "name": "Jujuy",
-      "catalogueStores": 29,
+      "catalogueStores": 24,
       "catalogueLocalityLabels": 8,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 29,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 24,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 24,
+      "appCoveredLocalities": 77,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-L",
       "name": "La Pampa",
-      "catalogueStores": 25,
+      "catalogueStores": 21,
       "catalogueLocalityLabels": 9,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 25,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 21,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 21,
+      "appCoveredLocalities": 49,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-F",
       "name": "La Rioja",
-      "catalogueStores": 6,
+      "catalogueStores": 4,
       "catalogueLocalityLabels": 2,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 6,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 4,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 4,
+      "appCoveredLocalities": 2,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-M",
       "name": "Mendoza",
-      "catalogueStores": 70,
+      "catalogueStores": 68,
       "catalogueLocalityLabels": 24,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 70,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 68,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 68,
+      "appCoveredLocalities": 195,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-N",
       "name": "Misiones",
-      "catalogueStores": 17,
-      "catalogueLocalityLabels": 4,
+      "catalogueStores": 10,
+      "catalogueLocalityLabels": 2,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 17,
+      "catalogueWithinAgeLimit": 10,
       "httpStatus": 200,
       "appSourceStatus": "delayed",
-      "appLastPriceDate": "2026-12-09",
-      "appStores": 17,
-      "appCoveredLocalities": 88,
-      "appGeneration": "2026-12-10T07:03:48.264Z",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 10,
+      "appCoveredLocalities": 20,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
       "matchesCatalogueGeneration": true
     },
     {
@@ -252,50 +253,50 @@
       "catalogueStores": 61,
       "catalogueLocalityLabels": 20,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
       "catalogueWithinAgeLimit": 61,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 61,
+      "appCoveredLocalities": 44,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-R",
       "name": "Río Negro",
-      "catalogueStores": 67,
+      "catalogueStores": 66,
       "catalogueLocalityLabels": 26,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 67,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 66,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 66,
+      "appCoveredLocalities": 106,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-A",
       "name": "Salta",
-      "catalogueStores": 50,
-      "catalogueLocalityLabels": 9,
+      "catalogueStores": 46,
+      "catalogueLocalityLabels": 8,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 50,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 46,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 46,
+      "appCoveredLocalities": 67,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-J",
@@ -303,33 +304,33 @@
       "catalogueStores": 14,
       "catalogueLocalityLabels": 5,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
       "catalogueWithinAgeLimit": 14,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 14,
+      "appCoveredLocalities": 59,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-D",
       "name": "San Luis",
-      "catalogueStores": 15,
+      "catalogueStores": 7,
       "catalogueLocalityLabels": 5,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 15,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 7,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 7,
+      "appCoveredLocalities": 33,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-Z",
@@ -337,50 +338,50 @@
       "catalogueStores": 30,
       "catalogueLocalityLabels": 15,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
       "catalogueWithinAgeLimit": 30,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 30,
+      "appCoveredLocalities": 19,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-S",
       "name": "Santa Fe",
-      "catalogueStores": 50,
-      "catalogueLocalityLabels": 19,
+      "catalogueStores": 46,
+      "catalogueLocalityLabels": 17,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 50,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 46,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 46,
+      "appCoveredLocalities": 276,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-G",
       "name": "Santiago del Estero",
-      "catalogueStores": 11,
-      "catalogueLocalityLabels": 5,
+      "catalogueStores": 6,
+      "catalogueLocalityLabels": 2,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
-      "catalogueWithinAgeLimit": 11,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "catalogueWithinAgeLimit": 6,
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 6,
+      "appCoveredLocalities": 45,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-V",
@@ -388,16 +389,16 @@
       "catalogueStores": 14,
       "catalogueLocalityLabels": 4,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
       "catalogueWithinAgeLimit": 14,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 14,
+      "appCoveredLocalities": 3,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     },
     {
       "code": "AR-T",
@@ -405,16 +406,16 @@
       "catalogueStores": 26,
       "catalogueLocalityLabels": 9,
       "catalogueSourceDates": [
-        "2026-12-09"
+        "2026-12-10"
       ],
       "catalogueWithinAgeLimit": 26,
-      "httpStatus": 503,
-      "appSourceStatus": null,
-      "appLastPriceDate": null,
-      "appStores": null,
-      "appCoveredLocalities": null,
-      "appGeneration": null,
-      "matchesCatalogueGeneration": false
+      "httpStatus": 200,
+      "appSourceStatus": "delayed",
+      "appLastPriceDate": "2026-12-10",
+      "appStores": 26,
+      "appCoveredLocalities": 101,
+      "appGeneration": "2026-12-11T08:38:10.063Z",
+      "matchesCatalogueGeneration": true
     }
   ],
   "changomas": [
@@ -422,8 +423,8 @@
       "storeId": "11|2|1081",
       "branch": "Rawson San Juan",
       "locality": "BARRIO RAWSON",
-      "sourceDate": "2026-12-09",
-      "sourceRows": 29061,
+      "sourceDate": "2026-12-10",
+      "sourceRows": 29087,
       "controlPresent": true,
       "sourceWithinAgeLimit": true,
       "unfilteredHttpStatus": 200,
@@ -437,8 +438,8 @@
       "storeId": "11|5|1006",
       "branch": "San Juan",
       "locality": "BARRIO RIVADAVIA",
-      "sourceDate": "2026-12-09",
-      "sourceRows": 29106,
+      "sourceDate": "2026-12-10",
+      "sourceRows": 29132,
       "controlPresent": true,
       "sourceWithinAgeLimit": true,
       "unfilteredHttpStatus": 200,
@@ -452,8 +453,8 @@
       "storeId": "11|2|1092",
       "branch": "San Juan Norte",
       "locality": "SAN JUAN",
-      "sourceDate": "2026-12-09",
-      "sourceRows": 29089,
+      "sourceDate": "2026-12-10",
+      "sourceRows": 29115,
       "controlPresent": true,
       "sourceWithinAgeLimit": true,
       "unfilteredHttpStatus": 200,
@@ -466,10 +467,10 @@
   ],
   "unfiltered": {
     "httpStatus": 200,
-    "quotes": 11,
+    "quotes": 12,
     "sourceStatus": "delayed",
-    "lastPriceDate": "2026-12-09",
+    "lastPriceDate": "2026-12-10",
     "availableStores": 14,
-    "generation": "2026-12-10T07:03:48.264Z"
+    "generation": "2026-12-11T08:38:10.063Z"
   }
 }
