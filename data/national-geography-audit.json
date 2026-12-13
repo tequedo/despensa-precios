@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T09:15:04.340Z",
+  "checkedAt": "2026-12-13T07:22:51.576Z",
   "source": "https://infra.datos.gob.ar/georef/provincias.geojson",
   "snapshotSha256": "b086852064c26813d9f607c82c91b4e74e18ea83fd21993ddedd473cf8495af5",
   "rejectedCount": 54,
@@ -133,19 +133,19 @@
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
-      "externalId": "10|3|270",
-      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
-      "locality": "Córdoba",
-      "latitude": -31.422513,
-      "longitude": -64.496978,
-      "reason": "coordinates_do_not_confirm_declared_province"
-    },
-    {
       "externalId": "10|3|871",
       "declaredProvince": "Ciudad Autónoma de Buenos Aires",
       "locality": "Córdoba",
       "latitude": -30.980625,
       "longitude": -64.098345,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
+      "externalId": "10|3|270",
+      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
+      "locality": "Córdoba",
+      "latitude": -31.422513,
+      "longitude": -64.496978,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
