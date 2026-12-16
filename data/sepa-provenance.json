@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T13:25:42.901Z",
+  "checkedAt": "2026-12-16T08:11:50.031Z",
   "status": "official_original_integrity_checked",
   "sourceType": "official_original",
   "authenticity": "official_https_download",
@@ -11,10 +11,10 @@
   "phase": "complete",
   "metadata": {
     "url": "https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios",
-    "startedAt": "2026-12-15T13:25:42.902Z",
-    "fetchedAt": "2026-12-15T13:25:43.732Z",
+    "startedAt": "2026-12-16T08:11:50.031Z",
+    "fetchedAt": "2026-12-16T08:11:51.337Z",
     "bytes": 11378,
-    "sha256": "70370af8964c4f1891440b3389c2428900153c15ff796efaa1930ecce906a48b",
+    "sha256": "df575a45afd7702bbfd5ba80724af9e413d0018b3aadddc201b7a240952961a8",
     "status": 200,
     "etag": null,
     "lastModified": null
@@ -23,298 +23,313 @@
     "mimetype": "application/zip",
     "cache_url": null,
     "hash": "",
-    "description": "Precios SEPA Minoristas lunes, 2026-12-14",
-    "name": "Lunes",
+    "description": "Precios SEPA Minoristas martes, 2026-12-15",
+    "name": "Martes",
     "format": "ZIP",
-    "url": "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/0a9069a9-06e8-4f98-874d-da5578693290/download/sepa_lunes.zip",
+    "url": "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/9dc06241-cc83-44f4-8e25-c9b1636b8bc8/download/sepa_martes.zip",
     "datastore_active": false,
-    "cache_last_updated": "2024-12-30T15:06:03",
+    "cache_last_updated": null,
     "package_id": "6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5",
-    "created": "2024-08-26T14:51:55.515836",
+    "created": "2024-08-28T15:45:30.561921",
     "state": "active",
     "mimetype_inner": null,
-    "last_modified": "2026-12-14T16:20:12.267Z",
-    "position": 4,
-    "revision_id": "240f7d27-fc7f-4ee3-9ac0-ee833a02b69d",
+    "last_modified": "2026-12-15T16:19:48.958Z",
+    "position": 3,
+    "revision_id": "aa70215f-80ef-4498-b3b0-d688dfafadbd",
     "url_type": "upload",
-    "id": "0a9069a9-06e8-4f98-874d-da5578693290",
+    "id": "9dc06241-cc83-44f4-8e25-c9b1636b8bc8",
     "resource_type": "file.upload",
-    "size": 338939865
+    "size": 325987713
   },
   "download": {
-    "url": "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/0a9069a9-06e8-4f98-874d-da5578693290/download/sepa_lunes.zip",
-    "startedAt": "2026-12-15T13:25:43.739Z",
-    "fetchedAt": "2026-12-15T13:26:36.614Z",
-    "bytes": 338939865,
-    "sha256": "de6db4ec3ae875bc61996b70119d737b2f3510113c97b6430a61dd7b2fde88e1",
+    "url": "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/9dc06241-cc83-44f4-8e25-c9b1636b8bc8/download/sepa_martes.zip",
+    "startedAt": "2026-12-16T08:11:51.343Z",
+    "fetchedAt": "2026-12-16T08:12:12.802Z",
+    "bytes": 325987713,
+    "sha256": "b9f1562c32397fa02e08f7cd93903a6ad97797ab8c357e566ca107f8c0b9bb5c",
     "status": 200,
-    "etag": "\"1797265212.68-338939865\"",
-    "lastModified": "Mon, 14 Dec 2026 16:20:12 GMT"
+    "etag": "\"1797351589.31-325987713\"",
+    "lastModified": "Tue, 15 Dec 2026 16:19:49 GMT"
   },
-  "downloadedAt": "2026-12-15T13:26:36.614Z",
+  "downloadedAt": "2026-12-16T08:12:12.802Z",
   "metadataAfter": {
     "url": "https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios",
-    "startedAt": "2026-12-15T13:26:36.615Z",
-    "fetchedAt": "2026-12-15T13:26:36.816Z",
+    "startedAt": "2026-12-16T08:12:12.802Z",
+    "fetchedAt": "2026-12-16T08:12:13.132Z",
     "bytes": 11378,
-    "sha256": "70370af8964c4f1891440b3389c2428900153c15ff796efaa1930ecce906a48b",
+    "sha256": "df575a45afd7702bbfd5ba80724af9e413d0018b3aadddc201b7a240952961a8",
     "status": 200,
     "etag": null,
     "lastModified": null
   },
   "archive": {
-    "bytes": 338939865,
-    "sha256": "de6db4ec3ae875bc61996b70119d737b2f3510113c97b6430a61dd7b2fde88e1",
+    "bytes": 325987713,
+    "sha256": "b9f1562c32397fa02e08f7cd93903a6ad97797ab8c357e566ca107f8c0b9bb5c",
     "format": "zip"
   },
   "payload": {
     "algorithm": "sha256-json-manifest-v1",
-    "sha256": "8aea089d86ae89d21ce3476529531091aa02e611e2ab1ca762511064c23e6186",
-    "files": 48,
-    "bytes": 1688505741,
-    "csvGroups": 16,
+    "sha256": "c469930d767d093afb913a36cd3492abe7974af784fbab2d4444bc84bae259a9",
+    "files": 51,
+    "bytes": 1570113477,
+    "csvGroups": 17,
     "emptyZipMarkers": []
   },
   "files": [
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-12_2026-12-14_09-05-10/comercio.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-12_2026-12-15_09-05-10/comercio.csv",
       "bytes": 337,
-      "sha256": "7980b287885fe1d72e28b0389ecad76e33a3bdcf0d51785f3fbdbadc19f11370"
+      "sha256": "98f83c0d72dceec394a528c559b34402a526e94a554cc3df263d006d95e47521"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-12_2026-12-14_09-05-10/productos.csv",
-      "bytes": 117881157,
-      "sha256": "11707b10ca3f0336b511ed6d33fdce042e6a02ad81647963ee26923cb6d60412"
+      "path": "2026-12-15/sepa_1_comercio-sepa-12_2026-12-15_09-05-10/productos.csv",
+      "bytes": 118047542,
+      "sha256": "066ce4f2f9599853c5173f29e192606c0bd7bd97d01e68c94ac6ebf9b8a6ece8"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-12_2026-12-14_09-05-10/sucursales.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-12_2026-12-15_09-05-10/sucursales.csv",
       "bytes": 23960,
-      "sha256": "b79e418fa8b930e12af0a458679ffe09216b8c49ecda246a7fa657ecccdb4037"
+      "sha256": "ad59c68be90b12fc62c996f6aa47fa2336e8fba7a297e6fc0c58e36df7195d85"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-13_2026-12-14_09-05-10/comercio.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-13_2026-12-15_09-05-10/comercio.csv",
       "bytes": 392,
-      "sha256": "3e07de090baf3d1eb17b34524ce6bf25a28d853a883821c19a46271892505574"
+      "sha256": "4719c2772d2da86d7575b324b85217eb6b6db7d47a1c88103cc1a072f3584b20"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-13_2026-12-14_09-05-10/productos.csv",
-      "bytes": 74441134,
-      "sha256": "89ef4f37e24baf1fd182c6eeaf2d83bbc9d56fca98e8a65ead49724c0b12b938"
+      "path": "2026-12-15/sepa_1_comercio-sepa-13_2026-12-15_09-05-10/productos.csv",
+      "bytes": 74055134,
+      "sha256": "bddc254d65ebb5b2f785b11d61542b6700391a7dd5d0cdd2b78c314c110cf60d"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-13_2026-12-14_09-05-10/sucursales.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-13_2026-12-15_09-05-10/sucursales.csv",
       "bytes": 44063,
-      "sha256": "4739362e8021e7c11e2907f0cc7f9fc0c40ab2326e217dd15a22f27fe77fef02"
+      "sha256": "853bd78e3dda176fdaa158e4741a22aeb89e92f7b08e02e66d78a82b6b529df6"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-15_2026-12-14_09-05-10/comercio.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-15_2026-12-15_09-05-10/comercio.csv",
       "bytes": 331,
-      "sha256": "fb8064b2257ba24c890f9109d76992bc9dcf7b9c692e3a39a80cfb1825233e4a"
+      "sha256": "ea45084fc4218c2a29c52c6cf18c03bf2cfa1968ba0d44f581fd402c1c0bec21"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-15_2026-12-14_09-05-10/productos.csv",
-      "bytes": 537010595,
-      "sha256": "de5f3743d6d9734aa3159d915eb0ffbc135fbb1d351310589ba9e65a3b5822a5"
+      "path": "2026-12-15/sepa_1_comercio-sepa-15_2026-12-15_09-05-10/productos.csv",
+      "bytes": 419038521,
+      "sha256": "117b486736d60e78b60ff5077d5baa336b624883e03ee8364dcbd8b468fbfc9b"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-15_2026-12-14_09-05-10/sucursales.csv",
-      "bytes": 212506,
-      "sha256": "257b1293f6311424cd9c64a4a480305a2a2aa0b312a8fca34f99965254affe00"
+      "path": "2026-12-15/sepa_1_comercio-sepa-15_2026-12-15_09-05-10/sucursales.csv",
+      "bytes": 212285,
+      "sha256": "ceb8988f70fb9abdfd9816e0211a4fcc63f7424c8329093fbf5b39faef2219e8"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-21_2026-12-14_09-05-10/comercio.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-20_2026-12-15_09-05-10/comercio.csv",
+      "bytes": 364,
+      "sha256": "41ec936f0c27824bd664b110114480e46234163f2c7dfe9344b857f2316ebded"
+    },
+    {
+      "path": "2026-12-15/sepa_1_comercio-sepa-20_2026-12-15_09-05-10/productos.csv",
+      "bytes": 815338,
+      "sha256": "91c97268c340a378b88d33277b7d5f747ccc338e0cb9ce2f8dc3f4b76d0b2b0d"
+    },
+    {
+      "path": "2026-12-15/sepa_1_comercio-sepa-20_2026-12-15_09-05-10/sucursales.csv",
+      "bytes": 1477,
+      "sha256": "4f0f48cbf5762b83cf4fb3dd2cc26522ce67153f19de56cebf746f3998066341"
+    },
+    {
+      "path": "2026-12-15/sepa_1_comercio-sepa-21_2026-12-15_09-05-10/comercio.csv",
       "bytes": 321,
-      "sha256": "1e687a98d31b7e4ffd91d4a8decb9a5e1a8e47731b9648f1f6bb0e274c5940da"
+      "sha256": "4778a6fb8171f6b4f8d362b6c9bfa7c2d93841a2cf6a94f18c5e48644990a236"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-21_2026-12-14_09-05-10/productos.csv",
-      "bytes": 3181218,
-      "sha256": "db959e442aa4ef07adf096903edf43355921cdc6b8aad831b276fb4a56ceb044"
+      "path": "2026-12-15/sepa_1_comercio-sepa-21_2026-12-15_09-05-10/productos.csv",
+      "bytes": 3151636,
+      "sha256": "8db60571d881b54a20856e17746af5041420f7409d353d4276b4978cc5559ddb"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-21_2026-12-14_09-05-10/sucursales.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-21_2026-12-15_09-05-10/sucursales.csv",
       "bytes": 5914,
-      "sha256": "6431e17d0114a76bd19ca4b17468365441f82536b8466b77339f91a766b870c5"
+      "sha256": "8b5b61ea835e290a86911839cb1387465b2069212533770ab43a838fca222ebc"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-23_2026-12-14_09-05-10/comercio.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-23_2026-12-15_09-05-10/comercio.csv",
       "bytes": 336,
-      "sha256": "09a0d45db113fcb42e791d204471c70e0428e43134aa1433af5184ef40e624d9"
+      "sha256": "6c45b72a35cd56fa2279d4384a7c0ca9a0bf4fd0f7f198cdb2f7ef6d1c801fd5"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-23_2026-12-14_09-05-10/productos.csv",
-      "bytes": 593635,
-      "sha256": "17198bcdd2670319d81949e5d262ff981b518fa6931af59e1a331b13c21e80ce"
+      "path": "2026-12-15/sepa_1_comercio-sepa-23_2026-12-15_09-05-10/productos.csv",
+      "bytes": 593703,
+      "sha256": "7aadfb67431216bd6d59a652fa6f16e3c7e67ba2a687fe2dc481f0908d060373"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-23_2026-12-14_09-05-10/sucursales.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-23_2026-12-15_09-05-10/sucursales.csv",
       "bytes": 11700,
-      "sha256": "dcea079de9ee4d2a5de3221dcd130372f96573524abb8ff7f21a640946877510"
+      "sha256": "d2355a9b0d538ba685a2ae9a2d0b3237bfb633bc5bf1daa1478b19022529f302"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-24_2026-12-14_09-05-10/comercio.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-24_2026-12-15_09-05-10/comercio.csv",
       "bytes": 411,
-      "sha256": "5afab8eca0c7b4d06f9787792fd1d7b7282f47a112db59d9a92bae26cd3f7612"
+      "sha256": "6d4f31b1e8be184c5345c7580ff14913968deef6f159f5a614983691bf36cd8e"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-24_2026-12-14_09-05-10/productos.csv",
-      "bytes": 37385226,
-      "sha256": "12ee53f0dd15d95c4589d09333f49f698bc88d11133d7f8c082408a24cf4686d"
+      "path": "2026-12-15/sepa_1_comercio-sepa-24_2026-12-15_09-05-10/productos.csv",
+      "bytes": 37229717,
+      "sha256": "09bdbb2d39cfcf29822468cf8e315d66125347b3834b83950402f9bdfc9c24b5"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-24_2026-12-14_09-05-10/sucursales.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-24_2026-12-15_09-05-10/sucursales.csv",
       "bytes": 74373,
-      "sha256": "89a73484ec52f188165008f4b2ed197b4cd776efc18bc2ff9a42fb11e316bc9c"
+      "sha256": "b3ae275e87e77ec85061adba533d30b7233fe01d49004e2133813ab7a59108d4"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-3_2026-12-14_09-05-10/comercio.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-3_2026-12-15_09-05-10/comercio.csv",
       "bytes": 306,
-      "sha256": "792b037285f02d5ad0baeaf12974c8eeb43d6af4fe3867f2bf4df2027f6f8173"
+      "sha256": "3a9d9c59bbe116308dee75aa406818e8c51266cd3f2216b4043998ecf79cc349"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-3_2026-12-14_09-05-10/productos.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-3_2026-12-15_09-05-10/productos.csv",
       "bytes": 931954,
-      "sha256": "8d215e75fdc46ff8113b97a62ecb90a3f72fd44890869cecf279dfc19b42a52b"
+      "sha256": "ad3a98ac5f0d721861b56a925727383b0f53914f845bf1d80695d68bf334e1c8"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-3_2026-12-14_09-05-10/sucursales.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-3_2026-12-15_09-05-10/sucursales.csv",
       "bytes": 9470,
-      "sha256": "dbce1e1a7bd734817348e9d0c03de5ff23e0b88586f09a57dcd54bc974314ee8"
+      "sha256": "1b3edab70d1b6da1446db0b5a17e59fe919eeaf4302ca86fd9da733cd53bf894"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-47_2026-12-14_09-05-10/comercio.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-47_2026-12-15_09-05-10/comercio.csv",
       "bytes": 431,
       "sha256": "3373dfdde2c40be282641d7e2389a46c616400692710036351f37ba9738759b1"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-47_2026-12-14_09-05-10/productos.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-47_2026-12-15_09-05-10/productos.csv",
       "bytes": 2024111,
       "sha256": "3ab5d50edcbc2c70c94cdc7465915aee4b27d26c432df32f4e7ca675564f90f3"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-47_2026-12-14_09-05-10/sucursales.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-47_2026-12-15_09-05-10/sucursales.csv",
       "bytes": 2085,
       "sha256": "1544f15c1fd5e547dfb8808fa2b644e4d717058830f5133edb57cfb7191b9587"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-4_2026-12-14_09-05-10/comercio.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-4_2026-12-15_09-05-10/comercio.csv",
       "bytes": 298,
-      "sha256": "79fed1f07c59c7e664530d5029c3649207464d36d2a4986e517932e777f30f00"
+      "sha256": "e797c5b4196418327f8c5c68af2ddf919734738d13a0448e07179c6d73d545b3"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-4_2026-12-14_09-05-10/productos.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-4_2026-12-15_09-05-10/productos.csv",
       "bytes": 26936,
-      "sha256": "96afd02ffd323a2bfdae43496f61cb8107d34ae017b0a22bbf4f45dfad305b5c"
+      "sha256": "26e6f453cd4a588ab1aa0bbb6ed94e94dc83baa8a0a6ed51ef63e47a83d788a0"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-4_2026-12-14_09-05-10/sucursales.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-4_2026-12-15_09-05-10/sucursales.csv",
       "bytes": 754,
-      "sha256": "4c24b05c856f8e29be988c7e7d01edb5821871d8e9b1df3eae9eb1f96d914495"
+      "sha256": "16e3b779352d470d5e878fa26e8803216c8485e945a0ea3e4ed39d826cf1ad7c"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-8_2026-12-14_09-05-10/comercio.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-8_2026-12-15_09-05-10/comercio.csv",
       "bytes": 304,
-      "sha256": "6c07c09f0df94632b37252304423646747696c7904b8e6cd13b90dbbbf66b3c4"
+      "sha256": "ce0ee4897787146876a8a3056bb31122363445d0ea8c2ba1f2ff539e653f5ac7"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-8_2026-12-14_09-05-10/productos.csv",
-      "bytes": 4943214,
-      "sha256": "9d93468772de074b62a3c7192dbc021c5760d77fbe25c838de4b7c2266fa9a1e"
+      "path": "2026-12-15/sepa_1_comercio-sepa-8_2026-12-15_09-05-10/productos.csv",
+      "bytes": 4942108,
+      "sha256": "bb1a52dadcb8fdbc56345a0421dec1a90d128584329129e7bab95fe7c43c1a32"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-8_2026-12-14_09-05-10/sucursales.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-8_2026-12-15_09-05-10/sucursales.csv",
       "bytes": 3191,
-      "sha256": "5f82493052403787ac19a6060baaaf4a3532fd6272bf716c032378390d32d238"
+      "sha256": "a24e6a200f322ac1ec65aae2520ead823dc6617eca8b46f57dde93479f69bd75"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-9_2026-12-14_09-05-10/comercio.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-9_2026-12-15_09-05-10/comercio.csv",
       "bytes": 494,
-      "sha256": "5d168cd981c5b010ca136e48bb94f36e61898b60893820b105288deaf2761170"
+      "sha256": "376cb28b1fb8d7d3a3e79dc07a0cf84eec9e06a7ec2f76378a2969a71b198d54"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-9_2026-12-14_09-05-10/productos.csv",
-      "bytes": 145842852,
-      "sha256": "10cfa7dcf8cdd6d5d89678cfe6ce868233cea9cb4b56c26dfae502135591bf85"
+      "path": "2026-12-15/sepa_1_comercio-sepa-9_2026-12-15_09-05-10/productos.csv",
+      "bytes": 145733384,
+      "sha256": "1de1b48affcae8374e595ea1268a0286f0d6be97c280e3d52abc18a1889375a1"
     },
     {
-      "path": "2026-12-14/sepa_1_comercio-sepa-9_2026-12-14_09-05-10/sucursales.csv",
+      "path": "2026-12-15/sepa_1_comercio-sepa-9_2026-12-15_09-05-10/sucursales.csv",
       "bytes": 55365,
-      "sha256": "585500a1a7111c1b07b17dfc8b1171bbe3de932918dd23d9f2ead41337c4b831"
+      "sha256": "adfd96fba46fccbd24fbcbf7b7283441717624aa9be6dd81e62bba578cfdae57"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-10_2026-12-14_01-05-07/comercio.csv",
+      "path": "2026-12-15/sepa_2_comercio-sepa-10_2026-12-15_01-05-08/comercio.csv",
       "bytes": 560,
-      "sha256": "3d98deab4936a2c399f39a1b1e778ce7933142386f2732c8184c3ea82e5951ad"
+      "sha256": "2a28be3ec53ec11eeb75078b389dfc8702a313e6fdf9ee4f4bb39fcb9d63593e"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-10_2026-12-14_01-05-07/productos.csv",
-      "bytes": 398378525,
-      "sha256": "8cca72160db2abc35fbc5156d5e9548ccdd74a79e911c33bb5ecb1fc5e265144"
+      "path": "2026-12-15/sepa_2_comercio-sepa-10_2026-12-15_01-05-08/productos.csv",
+      "bytes": 398565653,
+      "sha256": "b1b6cc62241b7bc3c757fc6d4b4d0cb715061257acb508c7d4409fc234416413"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-10_2026-12-14_01-05-07/sucursales.csv",
+      "path": "2026-12-15/sepa_2_comercio-sepa-10_2026-12-15_01-05-08/sucursales.csv",
       "bytes": 155476,
-      "sha256": "09229b66a4ed94a1affe61ee95021488bcabaa7d96dbf6b9d37c9c5b4831cac6"
+      "sha256": "dd15ee22f9734eb17bf58ac9ff4f7d97827eb8c21af5493f84ea4f3127e89349"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-11_2026-12-14_01-05-07/comercio.csv",
+      "path": "2026-12-15/sepa_2_comercio-sepa-11_2026-12-15_01-05-08/comercio.csv",
       "bytes": 685,
-      "sha256": "2eb559ac97b15f2911be9e2dbd1cee9c78f6d70e8b719f63096fc01f97667639"
+      "sha256": "4f5afe81e901e80a3958dd326e31de6767a804859bfca58aae1c3efd21a2ef06"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-11_2026-12-14_01-05-07/productos.csv",
-      "bytes": 244261193,
-      "sha256": "2063b31e80d2b0f880d98328e517e855fc224e4e11144f166e509a2760af18a8"
+      "path": "2026-12-15/sepa_2_comercio-sepa-11_2026-12-15_01-05-08/productos.csv",
+      "bytes": 243029261,
+      "sha256": "272b7109525a5701c833d4bac539db77015b330781a6d9f7b33203282ffbe835"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-11_2026-12-14_01-05-07/sucursales.csv",
+      "path": "2026-12-15/sepa_2_comercio-sepa-11_2026-12-15_01-05-08/sucursales.csv",
       "bytes": 19408,
-      "sha256": "572a6e529950cf6f2a1247db586d9ef7e1dc7dbbc7242813b15e5334b462aba8"
+      "sha256": "0d989a2cf3590ab26799ebfacc3dd0298745e5a147a64426dae3e823f4a77fd5"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-2_2026-12-14_01-05-07/comercio.csv",
+      "path": "2026-12-15/sepa_2_comercio-sepa-2_2026-12-15_01-05-08/comercio.csv",
       "bytes": 563,
-      "sha256": "3ee8e5763ce60fc126d34521893dfa32dd80c44ee27d38634cf647813b35449f"
+      "sha256": "eb400d8c17c2b6ba3be38db1571aca171810ea5ccab68f8a1965a76c49b5de11"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-2_2026-12-14_01-05-07/productos.csv",
-      "bytes": 117013181,
-      "sha256": "555e9dbd403f51dcc7178510bc8e7fae1e38ecef6d5bf179de8fed782ae9360f"
+      "path": "2026-12-15/sepa_2_comercio-sepa-2_2026-12-15_01-05-08/productos.csv",
+      "bytes": 117335999,
+      "sha256": "bbf44d2bf7e9cdcf86d75d7f2dc12fa8074f06221002e35f45c67dde874c9b24"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-2_2026-12-14_01-05-07/sucursales.csv",
+      "path": "2026-12-15/sepa_2_comercio-sepa-2_2026-12-15_01-05-08/sucursales.csv",
       "bytes": 38082,
-      "sha256": "8983a44e7dd3a0e5f82433acdd34a8f94c6802195f490ba70069b18b3e99ae13"
+      "sha256": "d066ea5d75d499fa9654d225c9be4c96da09796cfccbd21df83bdf36e281b2e7"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-5_2026-12-14_01-05-07/comercio.csv",
+      "path": "2026-12-15/sepa_2_comercio-sepa-5_2026-12-15_01-05-08/comercio.csv",
       "bytes": 343,
-      "sha256": "01d9409c88ff894b01517d6f03081933597cad5bf55ee2e73a9c59c12e6c866a"
+      "sha256": "c87c626ad9333edc985d1f600dd1ec047477a3b595deeb0741900d42343bb787"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-5_2026-12-14_01-05-07/productos.csv",
+      "path": "2026-12-15/sepa_2_comercio-sepa-5_2026-12-15_01-05-08/productos.csv",
       "bytes": 2091147,
-      "sha256": "354fd2fd5422aaa903de9754a54eea644981043a29dce172c51c296d6ae74db5"
+      "sha256": "a70b4321d7258deb1e86b461cab693ea3b76342194a27c3b42cb852517218506"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-5_2026-12-14_01-05-07/sucursales.csv",
+      "path": "2026-12-15/sepa_2_comercio-sepa-5_2026-12-15_01-05-08/sucursales.csv",
       "bytes": 1861,
-      "sha256": "54d6e350f8e1f5f585e09ba8fda066e5ac4d762783504b3ff5b6b4a1fd83425d"
+      "sha256": "2d1c508778705de50a32fc376452f1935b6a490c91b3c9f8a6e4b97c2edf9929"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-6_2026-12-14_01-05-07/comercio.csv",
+      "path": "2026-12-15/sepa_2_comercio-sepa-6_2026-12-15_01-05-08/comercio.csv",
       "bytes": 440,
-      "sha256": "858fb507789dd697347e9426deb82de8a84c906524428f908c7e39b865483638"
+      "sha256": "825e024048588284c2b0a0262366e8bcace9a1efef4215a48fb405978ab26d1f"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-6_2026-12-14_01-05-07/productos.csv",
-      "bytes": 1828097,
-      "sha256": "47791b295d7e20e8d074281dc7e4a0601ceb58aac553cde514ff9858a40155eb"
+      "path": "2026-12-15/sepa_2_comercio-sepa-6_2026-12-15_01-05-08/productos.csv",
+      "bytes": 1828147,
+      "sha256": "2b8c4028d69e93c05b07e7944068894c7dc17a5326178b546d3989e669734a55"
     },
     {
-      "path": "2026-12-14/sepa_2_comercio-sepa-6_2026-12-14_01-05-07/sucursales.csv",
+      "path": "2026-12-15/sepa_2_comercio-sepa-6_2026-12-15_01-05-08/sucursales.csv",
       "bytes": 6806,
-      "sha256": "c7a0804dcf30afe059a1920e667ce78b726fb03d7f4c4cb6f1037fded39ca8c4"
+      "sha256": "73c540811e647c79491a2a06a29138f8112bcaa0a0ea891d4c71e325b2678b0f"
     }
   ],
   "selection": {
@@ -323,9 +338,9 @@
     "attempts": [
       {
         "source": "official",
-        "startedAt": "2026-12-15T13:25:42.901Z",
+        "startedAt": "2026-12-16T08:11:50.031Z",
         "status": "official_original_integrity_checked",
-        "sourceModified": "2026-12-14T16:20:12.267Z"
+        "sourceModified": "2026-12-15T16:19:48.958Z"
       }
     ]
   }
