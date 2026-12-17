@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-16T23:58:45.638Z",
+  "checkedAt": "2026-12-17T21:49:04.904Z",
   "source": "https://infra.datos.gob.ar/georef/provincias.geojson",
   "snapshotSha256": "b086852064c26813d9f607c82c91b4e74e18ea83fd21993ddedd473cf8495af5",
-  "rejectedCount": 52,
+  "rejectedCount": 53,
   "rejected": [
     {
       "externalId": "10|4|504",
@@ -18,14 +18,6 @@
       "locality": "Cañuelas",
       "latitude": -35.03737,
       "longitude": -58.75824,
-      "reason": "coordinates_do_not_confirm_declared_province"
-    },
-    {
-      "externalId": "24|2|33",
-      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
-      "locality": "Capital Federal",
-      "latitude": -34.556553,
-      "longitude": -58.413303,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
@@ -173,19 +165,19 @@
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
-      "externalId": "10|3|172",
-      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
-      "locality": "Córdoba",
-      "latitude": -32.890284,
-      "longitude": -68.837131,
-      "reason": "coordinates_do_not_confirm_declared_province"
-    },
-    {
       "externalId": "10|3|173",
       "declaredProvince": "Ciudad Autónoma de Buenos Aires",
       "locality": "Córdoba",
       "latitude": -31.417325,
       "longitude": -64.188484,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
+      "externalId": "10|3|172",
+      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
+      "locality": "Córdoba",
+      "latitude": -32.890284,
+      "longitude": -68.837131,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
@@ -221,19 +213,19 @@
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
-      "externalId": "10|3|874",
-      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
-      "locality": "Córdoba",
-      "latitude": -31.387152,
-      "longitude": -64.21515,
-      "reason": "coordinates_do_not_confirm_declared_province"
-    },
-    {
       "externalId": "10|3|865",
       "declaredProvince": "Ciudad Autónoma de Buenos Aires",
       "locality": "Córdoba",
       "latitude": -31.239049,
       "longitude": -64.464619,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
+      "externalId": "10|3|874",
+      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
+      "locality": "Córdoba",
+      "latitude": -31.387152,
+      "longitude": -64.21515,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
@@ -341,6 +333,14 @@
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
+      "externalId": "13|1|153",
+      "declaredProvince": "Buenos Aires",
+      "locality": "Caballito",
+      "latitude": -34.62125803467796,
+      "longitude": -58.42812344948098,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
       "externalId": "10|4|67",
       "declaredProvince": "Buenos Aires",
       "locality": "La Pampa",
@@ -370,6 +370,14 @@
       "locality": "SAN CLEMENTE DEL TUYU",
       "latitude": -36.3588,
       "longitude": -56.7186,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
+      "externalId": "13|1|150",
+      "declaredProvince": "Buenos Aires",
+      "locality": "San Telmo",
+      "latitude": -34.61728228903599,
+      "longitude": -58.37245775640857,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
