@@ -1,181 +1,241 @@
 {
   "schemaVersion": 2,
   "version": "2026-11-02.marcas-abreviadas.1",
-  "generatedAt": "2026-12-18T00:53:01.511Z",
+  "generatedAt": "2026-12-18T21:20:05.179Z",
   "sourceFieldsPreserved": true,
   "exceptionStorage": "bounded_ndjson_parts",
   "provinces": {
     "AR-C": {
-      "records": 4045796,
-      "quoteEligible": 3911190,
-      "quarantined": 134606,
-      "needsMeaningReview": 1577186,
+      "records": 4256828,
+      "quoteEligible": 3968418,
+      "quarantined": 288410,
+      "needsMeaningReview": 1728970,
       "byReason": {
-        "package_conflict": 106561,
-        "semantic_fingerprint_changed": 21366,
-        "list_price_out_of_range": 4091,
-        "meat_unit_not_exact_1kg": 2508,
+        "package_conflict": 259761,
+        "semantic_fingerprint_changed": 22388,
         "meat_price_out_of_range": 72,
+        "meat_unit_not_exact_1kg": 2524,
+        "list_price_out_of_range": 3657,
         "source_content_dimension_review": 2,
         "source_length_dimension_review": 2,
         "source_variant_conflict": 2,
         "source_peer_content_conflict": 2
       },
-      "exceptionsCount": 134606,
+      "exceptionsCount": 288410,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-C/part-000001.ndjson",
-          "records": 17591,
-          "bytes": 1999992,
-          "sha256": "683a5664a6fbd839170eef0de413500464daa2d4730ee77601f6357084a47717"
+          "records": 17587,
+          "bytes": 1999886,
+          "sha256": "d34be4040a34e570cdce98adcfd0a099e8d9814535164137f714dc3113736957"
         },
         {
           "file": "catalog-audits/AR-C/part-000002.ndjson",
-          "records": 17078,
-          "bytes": 1999936,
-          "sha256": "04b9677ef0a26bf5480ba57a5116eefb8457211a823f86ef5a1831f2dfbef8fd"
+          "records": 17116,
+          "bytes": 1999946,
+          "sha256": "8acdd583c94d85a9d4fed9c07fbc5fad003bb433575abb977627aebf6540dcf2"
         },
         {
           "file": "catalog-audits/AR-C/part-000003.ndjson",
-          "records": 18893,
-          "bytes": 1999915,
-          "sha256": "d7abe4c02bee452b38f77e633046083febfff6980fda34f85ea8772d9efdafb6"
+          "records": 18729,
+          "bytes": 1999935,
+          "sha256": "49a1e60bd6437981d019e7c78ae6b9a55cc59b8ede10c3fe1040beee29b22b19"
         },
         {
           "file": "catalog-audits/AR-C/part-000004.ndjson",
-          "records": 18937,
-          "bytes": 1999932,
-          "sha256": "e8a9d31b0b609f1bb6b085f207f1943a715ddd336370b06858cfdd2660cf68fd"
+          "records": 18679,
+          "bytes": 1999949,
+          "sha256": "5c5483d9247313455620af6fdba93e990f86540215177ec0d31f42c48b2a172c"
         },
         {
           "file": "catalog-audits/AR-C/part-000005.ndjson",
-          "records": 18909,
-          "bytes": 1999963,
-          "sha256": "759c2050d1e0d543ed9ec9e514a8bda01d766ffe45b8e02975cc4eb6dbc10740"
+          "records": 18679,
+          "bytes": 1999937,
+          "sha256": "1d02947e9d607ae42851e31b530e29324a72ec1bac091a2aa725ef5229a6a9e6"
         },
         {
           "file": "catalog-audits/AR-C/part-000006.ndjson",
-          "records": 18784,
-          "bytes": 1999932,
-          "sha256": "2019cbb0347c4fc939151e17eefb61b9c4f0529a22329bb7d9874aa6b4d7775a"
+          "records": 18550,
+          "bytes": 1999946,
+          "sha256": "ca806115e4069af091c888af8093c2d9c8e38e495d4a9af38eda6a0545f2bc3f"
         },
         {
           "file": "catalog-audits/AR-C/part-000007.ndjson",
-          "records": 18942,
-          "bytes": 1999908,
-          "sha256": "2cb56a0a30c21932abb0db62bafcff83a6e348e70495dfc7f622bbb057e5d211"
+          "records": 18507,
+          "bytes": 1999980,
+          "sha256": "3a15b1b6be1f3a5e77b8b563fe37edfcd6996f190dd921e7607194f649a1f730"
         },
         {
           "file": "catalog-audits/AR-C/part-000008.ndjson",
-          "records": 5472,
-          "bytes": 619754,
-          "sha256": "9627f31f85b454cfecafc6b0538f4068787bb01a437450c28c15aa8741c87713"
+          "records": 18506,
+          "bytes": 1999944,
+          "sha256": "a89491aaff3dd76fce26ad8d7fd5b18a26b2c5b5be74a577fa6999a05db5aa07"
+        },
+        {
+          "file": "catalog-audits/AR-C/part-000009.ndjson",
+          "records": 18506,
+          "bytes": 1999932,
+          "sha256": "1f867e6000dcf319277b19f9de8f68467f8548272bbf53a6033e3776cd334c07"
+        },
+        {
+          "file": "catalog-audits/AR-C/part-000010.ndjson",
+          "records": 18506,
+          "bytes": 1999896,
+          "sha256": "c18015cf84bead73418fa5bf3c9fbc9c4f6d6038991e8abd840e7f1e18d81969"
+        },
+        {
+          "file": "catalog-audits/AR-C/part-000011.ndjson",
+          "records": 18747,
+          "bytes": 1999943,
+          "sha256": "20bcbe59266fdcbd97791cdf66db18a22f25a5f12ddd41e0a2f05ad1bc215974"
+        },
+        {
+          "file": "catalog-audits/AR-C/part-000012.ndjson",
+          "records": 18922,
+          "bytes": 1999995,
+          "sha256": "77f60d1553b137a63d7b8270eef661a1921a1f6ece422e08b1768306e7c0e914"
+        },
+        {
+          "file": "catalog-audits/AR-C/part-000013.ndjson",
+          "records": 18936,
+          "bytes": 1999905,
+          "sha256": "1162931e6d0684f15c8f6f4f8305b21331e737f7be82f70f0135fe3ae670f1cc"
+        },
+        {
+          "file": "catalog-audits/AR-C/part-000014.ndjson",
+          "records": 18826,
+          "bytes": 1999963,
+          "sha256": "30489644b93b49b71527d0b6139a4be227b8761b40225e4d87c0cd48d7dd0fb2"
+        },
+        {
+          "file": "catalog-audits/AR-C/part-000015.ndjson",
+          "records": 18935,
+          "bytes": 1999923,
+          "sha256": "3f5d3d5736db741af19cca07dc8c34809cb5265f0ffbe53130509b37f128cd71"
+        },
+        {
+          "file": "catalog-audits/AR-C/part-000016.ndjson",
+          "records": 10679,
+          "bytes": 1171193,
+          "sha256": "f574133c099e7af5b7202af255a6f3919a4b218b6e5e70eee552983f1d2a98ee"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-B": {
-      "records": 5342291,
-      "quoteEligible": 5127412,
-      "quarantined": 214879,
-      "needsMeaningReview": 2657113,
+      "records": 5396819,
+      "quoteEligible": 5148349,
+      "quarantined": 248470,
+      "needsMeaningReview": 2698816,
       "byReason": {
-        "package_conflict": 180771,
-        "semantic_fingerprint_changed": 24981,
-        "meat_unit_not_exact_1kg": 3413,
+        "package_conflict": 214601,
+        "semantic_fingerprint_changed": 25117,
+        "meat_unit_not_exact_1kg": 3457,
         "meat_price_out_of_range": 237,
-        "list_price_out_of_range": 5331,
+        "list_price_out_of_range": 4911,
         "source_content_dimension_review": 32,
         "source_length_dimension_review": 32,
         "source_variant_conflict": 32,
         "source_peer_content_conflict": 32,
-        "retail_water_capacity_review": 18
+        "retail_water_capacity_review": 19
       },
-      "exceptionsCount": 214879,
+      "exceptionsCount": 248470,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-B/part-000001.ndjson",
-          "records": 17537,
-          "bytes": 1999921,
-          "sha256": "d560f3bc9d83f42f08b0a89aca5696b88dabaa12064c2dd0e49b3525d739d179"
+          "records": 17535,
+          "bytes": 1999933,
+          "sha256": "84c09f41fc851cef9f0c8fb429a29d64743f9c557f6750dff74d8165d44abb57"
         },
         {
           "file": "catalog-audits/AR-B/part-000002.ndjson",
-          "records": 16868,
-          "bytes": 1999950,
-          "sha256": "fc4a2cd18ce4e35b6e6147674fa7b5c8ebe4fc854fb2c8ed8c455476efc4e878"
+          "records": 16859,
+          "bytes": 1999991,
+          "sha256": "c8b4037970f6926f5e8244bcfd2f8ffbdffc6bc6278190baeb700404dfddb8d6"
         },
         {
           "file": "catalog-audits/AR-B/part-000003.ndjson",
-          "records": 18858,
+          "records": 18440,
           "bytes": 1999969,
-          "sha256": "edf5b80de932d63ff63a0af5c56d158d6496387ac2f6d3253fd23d69ad9e8681"
+          "sha256": "552d1c7eb668558ff83d812853134d8715a0201bc0ecc8bdbe4934a6f7387e46"
         },
         {
           "file": "catalog-audits/AR-B/part-000004.ndjson",
-          "records": 18830,
-          "bytes": 1999999,
-          "sha256": "afe800a9b6c0382d03f75522b7b47f77a199f1d77f1390aa0f464e9a778c62c1"
+          "records": 18543,
+          "bytes": 1999972,
+          "sha256": "86448adac38c56df72d406ec5123ee81f9a43f12b2506c4ccbbd1575b69733a0"
         },
         {
           "file": "catalog-audits/AR-B/part-000005.ndjson",
-          "records": 18891,
-          "bytes": 1999911,
-          "sha256": "3ebe529c1a8736f01b006d664e291ad20355395b5c8a95564489f136e675cdbc"
+          "records": 18849,
+          "bytes": 1999954,
+          "sha256": "23de20037eb1dd3f446d2e9fa50129fa33e2f1fd070e985a2fa00615509e80ae"
         },
         {
           "file": "catalog-audits/AR-B/part-000006.ndjson",
-          "records": 18820,
-          "bytes": 1999911,
-          "sha256": "7dc6bcfd4409b9119a488aaa72cf46953c0e7de498aad53bca75260340fc8149"
+          "records": 18924,
+          "bytes": 1999927,
+          "sha256": "8f5964582ceef7c76d33c93d1f66682cbc38df5a50409a48b149918681b7339e"
         },
         {
           "file": "catalog-audits/AR-B/part-000007.ndjson",
-          "records": 18934,
-          "bytes": 1999959,
-          "sha256": "d9ab2290af1afa4fd20ee2f4052c01eeca421d96ad7a3e120605f0f920d30c7d"
+          "records": 18904,
+          "bytes": 1999963,
+          "sha256": "da9bfdedca02063b76c24fce6d2c86a6e1404f20d70a166715ea59a9701544f4"
         },
         {
           "file": "catalog-audits/AR-B/part-000008.ndjson",
-          "records": 18802,
-          "bytes": 1999963,
-          "sha256": "97b592a948dac792654f44fdcf4291f60f226a1f0637e3a7d2d9a5c94c495067"
+          "records": 18858,
+          "bytes": 1999985,
+          "sha256": "02ad2924808f3b71fdd0a3f4b7c918148b3d42e77cf42240b7449ba3454a833a"
         },
         {
           "file": "catalog-audits/AR-B/part-000009.ndjson",
-          "records": 18921,
-          "bytes": 1999986,
-          "sha256": "a0bd2973f0b58ecb0c075d5bb9669d5657176c5a88aa06219c4d7d2ce4ac2084"
+          "records": 18993,
+          "bytes": 1999946,
+          "sha256": "734ff7db8383dde67524272b3639b3aae68e4d5c185cb5502221631a10165472"
         },
         {
           "file": "catalog-audits/AR-B/part-000010.ndjson",
-          "records": 18900,
-          "bytes": 1999922,
-          "sha256": "0efa8b737b1ad2e7f2be775cd34b8ee3083d80d0818d3af0dbd3d64265455245"
+          "records": 18796,
+          "bytes": 1999965,
+          "sha256": "d711ac7ab9c8cedabb30afca8703e2a0b98b33d7326ba9edcad189080073de83"
         },
         {
           "file": "catalog-audits/AR-B/part-000011.ndjson",
-          "records": 18278,
-          "bytes": 1999899,
-          "sha256": "a27c72e1d91d786a931b7a331099b3a76dab68ee092ea852332770dd2f2f5231"
+          "records": 18877,
+          "bytes": 1999931,
+          "sha256": "752009a35eda7e01447b65af80019030097d9fc1d39be2ba2abfe9f6d52f24b9"
         },
         {
           "file": "catalog-audits/AR-B/part-000012.ndjson",
-          "records": 11240,
-          "bytes": 1240219,
-          "sha256": "033922428f458a5ce22c7922a8a12cef8851b1b083398ec5b2df4f01d4a5ab97"
+          "records": 18916,
+          "bytes": 1999981,
+          "sha256": "0b47776b74ce60fc0d6d8562e206d582366f706a244942a87f26fab34ad2bbcb"
+        },
+        {
+          "file": "catalog-audits/AR-B/part-000013.ndjson",
+          "records": 18122,
+          "bytes": 1999987,
+          "sha256": "8979f754323004e24c0192bd91225913041f35a5c9899eb28c7d55f1c583d43d"
+        },
+        {
+          "file": "catalog-audits/AR-B/part-000014.ndjson",
+          "records": 7854,
+          "bytes": 866159,
+          "sha256": "9dedb85435a20cb53f364082849e357da54ad4c4f3e84f12fcdaeed2ad9ed981"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-K": {
-      "records": 76106,
-      "quoteEligible": 67338,
-      "quarantined": 8768,
-      "needsMeaningReview": 39295,
+      "records": 75932,
+      "quoteEligible": 67136,
+      "quarantined": 8796,
+      "needsMeaningReview": 39237,
       "byReason": {
-        "package_conflict": 8554,
-        "semantic_fingerprint_changed": 113,
+        "package_conflict": 8580,
+        "semantic_fingerprint_changed": 115,
         "meat_unit_not_exact_1kg": 46,
         "list_price_out_of_range": 45,
         "meat_price_out_of_range": 6,
@@ -184,27 +244,27 @@
         "source_variant_conflict": 1,
         "source_peer_content_conflict": 1
       },
-      "exceptionsCount": 8768,
+      "exceptionsCount": 8796,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-K/part-000001.ndjson",
-          "records": 8768,
-          "bytes": 933111,
-          "sha256": "04fcf52a022abadeb875840cd9de98917378475bd05c7931bdf571e6fdcc659a"
+          "records": 8796,
+          "bytes": 936102,
+          "sha256": "69a8f30925d3105dbef52531a64598196eecc71c3d71546e410d60e1ea98eee2"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-H": {
-      "records": 62931,
-      "quoteEligible": 60292,
-      "quarantined": 2639,
-      "needsMeaningReview": 35776,
+      "records": 71502,
+      "quoteEligible": 62580,
+      "quarantined": 8922,
+      "needsMeaningReview": 41921,
       "byReason": {
-        "package_conflict": 2469,
-        "semantic_fingerprint_changed": 75,
+        "package_conflict": 8722,
+        "list_price_out_of_range": 50,
+        "semantic_fingerprint_changed": 103,
         "meat_unit_not_exact_1kg": 36,
-        "list_price_out_of_range": 48,
         "meat_price_out_of_range": 6,
         "source_content_dimension_review": 1,
         "source_length_dimension_review": 1,
@@ -212,26 +272,26 @@
         "source_peer_content_conflict": 1,
         "retail_water_capacity_review": 1
       },
-      "exceptionsCount": 2639,
+      "exceptionsCount": 8922,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-H/part-000001.ndjson",
-          "records": 2639,
-          "bytes": 282799,
-          "sha256": "92316368a7fdbd15be2130956f99598daf32826ccb7b0c0d5d11c2d66899ed4b"
+          "records": 8922,
+          "bytes": 961700,
+          "sha256": "824bc7f1a0f1d1dc2ee52e0bc4e58e3cabc97b6f73e7b652251b368ecd0770ae"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-U": {
-      "records": 363276,
-      "quoteEligible": 352286,
-      "quarantined": 10990,
-      "needsMeaningReview": 179791,
+      "records": 363966,
+      "quoteEligible": 352402,
+      "quarantined": 11564,
+      "needsMeaningReview": 180604,
       "byReason": {
-        "semantic_fingerprint_changed": 675,
-        "package_conflict": 9961,
-        "meat_unit_not_exact_1kg": 131,
+        "semantic_fingerprint_changed": 674,
+        "package_conflict": 10540,
+        "meat_unit_not_exact_1kg": 127,
         "list_price_out_of_range": 173,
         "meat_price_out_of_range": 12,
         "source_content_dimension_review": 4,
@@ -240,27 +300,27 @@
         "source_peer_content_conflict": 4,
         "retail_water_capacity_review": 22
       },
-      "exceptionsCount": 10990,
+      "exceptionsCount": 11564,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-U/part-000001.ndjson",
-          "records": 10990,
-          "bytes": 1185109,
-          "sha256": "04e13ea8fca9964efa347bf1ec2453a61676e4402d679011bdddceca4fff2858"
+          "records": 11564,
+          "bytes": 1247057,
+          "sha256": "38d59e5a66b8f4f89d43efba2cfd859ba87467135747fd1ae998b2ed8bcaae41"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-X": {
-      "records": 721519,
-      "quoteEligible": 628140,
-      "quarantined": 93379,
-      "needsMeaningReview": 345757,
+      "records": 776332,
+      "quoteEligible": 642841,
+      "quarantined": 133491,
+      "needsMeaningReview": 386546,
       "byReason": {
-        "semantic_fingerprint_changed": 1188,
-        "package_conflict": 91353,
-        "list_price_out_of_range": 360,
-        "meat_unit_not_exact_1kg": 401,
+        "semantic_fingerprint_changed": 1322,
+        "package_conflict": 131339,
+        "list_price_out_of_range": 364,
+        "meat_unit_not_exact_1kg": 389,
         "meat_price_out_of_range": 41,
         "source_content_dimension_review": 7,
         "source_length_dimension_review": 7,
@@ -268,104 +328,122 @@
         "source_peer_content_conflict": 7,
         "retail_water_capacity_review": 8
       },
-      "exceptionsCount": 93379,
+      "exceptionsCount": 133491,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-X/part-000001.ndjson",
-          "records": 18863,
-          "bytes": 1999902,
-          "sha256": "1748b081a1ba51126d57eebdcfa746c1d7403423c9aef8d4183561a2026af313"
+          "records": 18583,
+          "bytes": 1999903,
+          "sha256": "9eaed7fcbd2ba7fe9fb33e5cc7d730637e6d0ce27a1a7a9c5bb836628b0e7895"
         },
         {
           "file": "catalog-audits/AR-X/part-000002.ndjson",
-          "records": 18888,
-          "bytes": 1999918,
-          "sha256": "dbf74df49e7eed1468da4abe16c001239ae432b557776d908ec23e8411eb9b5f"
+          "records": 18511,
+          "bytes": 1999927,
+          "sha256": "968f5a8d77dba534eb62632c4f4278804860fdc23dcf3af4606416c98434c8f0"
         },
         {
           "file": "catalog-audits/AR-X/part-000003.ndjson",
-          "records": 18855,
-          "bytes": 1999938,
-          "sha256": "da0560b5d966c06c4a75654c9a6f903e2b2b72ce10830103f4f818f00efb41fc"
+          "records": 18838,
+          "bytes": 1999936,
+          "sha256": "a75114da6a1f3ea946d952ac1563a47f82016ec379032217f73db33c7a4eb991"
         },
         {
           "file": "catalog-audits/AR-X/part-000004.ndjson",
-          "records": 18899,
-          "bytes": 1999993,
-          "sha256": "f4fd34a43c54903c767f88573feda7afb43b2ac4cc757fd349938501e042d2db"
+          "records": 18918,
+          "bytes": 1999941,
+          "sha256": "5137ca8dced45623d38d9c4283c444e8c523422f86de66005cbcbd06bcc29e4a"
         },
         {
           "file": "catalog-audits/AR-X/part-000005.ndjson",
-          "records": 17874,
-          "bytes": 1915694,
-          "sha256": "2ad4eaaffd4f33fe77c5d1e6c571ac35cc11ca08da135c2da3a3b1b9cfc83617"
+          "records": 18870,
+          "bytes": 1999896,
+          "sha256": "a6b3121358fe3f92c19d7a97fae8e93f1a2d457498bb9e2d2207a1d477fdaeee"
+        },
+        {
+          "file": "catalog-audits/AR-X/part-000006.ndjson",
+          "records": 18854,
+          "bytes": 1999908,
+          "sha256": "3f5f35aad8792776abd351ef481be6f01fd58b2ac1befeb75da3b406df1f56af"
+        },
+        {
+          "file": "catalog-audits/AR-X/part-000007.ndjson",
+          "records": 18739,
+          "bytes": 1999943,
+          "sha256": "d8f935072523719b10b8330c72e209b832f53bc9324240b12b45b596327f83e7"
+        },
+        {
+          "file": "catalog-audits/AR-X/part-000008.ndjson",
+          "records": 2178,
+          "bytes": 238427,
+          "sha256": "c9e75a36ee6d740cde9ae7e448b324232718f38293bf80fdae18baf9379d3998"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-W": {
-      "records": 201198,
-      "quoteEligible": 194732,
-      "quarantined": 6466,
-      "needsMeaningReview": 119647,
+      "records": 201549,
+      "quoteEligible": 195123,
+      "quarantined": 6426,
+      "needsMeaningReview": 119976,
       "byReason": {
-        "package_conflict": 5416,
-        "list_price_out_of_range": 265,
-        "semantic_fingerprint_changed": 678,
-        "meat_unit_not_exact_1kg": 77,
+        "package_conflict": 5379,
+        "list_price_out_of_range": 250,
+        "semantic_fingerprint_changed": 682,
+        "meat_unit_not_exact_1kg": 85,
         "meat_price_out_of_range": 18,
         "source_content_dimension_review": 3,
         "source_length_dimension_review": 3,
         "source_variant_conflict": 3,
         "source_peer_content_conflict": 3
       },
-      "exceptionsCount": 6466,
+      "exceptionsCount": 6426,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-W/part-000001.ndjson",
-          "records": 6466,
-          "bytes": 702172,
-          "sha256": "65ae8addde8817146bf6665a257e24da0f60be8ed251a9bb6c261dbbf2ef9b9a"
+          "records": 6426,
+          "bytes": 697910,
+          "sha256": "2c93f3463f88d1d2128a0aa8293d46fdfd198d87b6c7a36717c7a354bc33f2e1"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-E": {
-      "records": 490463,
-      "quoteEligible": 476687,
-      "quarantined": 13776,
-      "needsMeaningReview": 237681,
+      "records": 496756,
+      "quoteEligible": 478939,
+      "quarantined": 17817,
+      "needsMeaningReview": 242340,
       "byReason": {
-        "package_conflict": 10101,
-        "semantic_fingerprint_changed": 2655,
+        "package_conflict": 14186,
+        "semantic_fingerprint_changed": 2666,
+        "meat_unit_not_exact_1kg": 292,
         "meat_price_out_of_range": 13,
-        "meat_unit_not_exact_1kg": 282,
-        "list_price_out_of_range": 717,
+        "list_price_out_of_range": 652,
         "source_content_dimension_review": 2,
         "source_length_dimension_review": 2,
         "source_variant_conflict": 2,
         "source_peer_content_conflict": 2
       },
-      "exceptionsCount": 13776,
+      "exceptionsCount": 17817,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-E/part-000001.ndjson",
-          "records": 13776,
-          "bytes": 1511503,
-          "sha256": "09b412753713297fc7f1d7d7fb754f7e3338b82608476679af06fb33b31feff8"
+          "records": 17817,
+          "bytes": 1946716,
+          "sha256": "7eb3751dc2117dc6b18dc72f08a7ec739e563fde3473a0258c01a9cbae891d86"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-P": {
-      "records": 110765,
-      "quoteEligible": 109362,
-      "quarantined": 1403,
-      "needsMeaningReview": 78461,
+      "records": 112025,
+      "quoteEligible": 109766,
+      "quarantined": 2259,
+      "needsMeaningReview": 79456,
       "byReason": {
-        "package_conflict": 1115,
-        "meat_unit_not_exact_1kg": 49,
-        "semantic_fingerprint_changed": 91,
+        "package_conflict": 1969,
+        "semantic_fingerprint_changed": 92,
+        "meat_unit_not_exact_1kg": 50,
         "list_price_out_of_range": 118,
         "meat_price_out_of_range": 18,
         "source_content_dimension_review": 3,
@@ -373,25 +451,25 @@
         "source_variant_conflict": 3,
         "source_peer_content_conflict": 3
       },
-      "exceptionsCount": 1403,
+      "exceptionsCount": 2259,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-P/part-000001.ndjson",
-          "records": 1403,
-          "bytes": 155266,
-          "sha256": "2c2e087be8ec40c93a9fc4f42eb4789a4d9710907b0e2055bdc77417ed25cf4a"
+          "records": 2259,
+          "bytes": 247730,
+          "sha256": "95b27bf32a05d1c81dd033ab733e71cc3c7efcda39dba537db54d67131d4593f"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-Y": {
-      "records": 85342,
-      "quoteEligible": 78310,
-      "quarantined": 7032,
-      "needsMeaningReview": 56407,
+      "records": 91352,
+      "quoteEligible": 79975,
+      "quarantined": 11377,
+      "needsMeaningReview": 60835,
       "byReason": {
-        "package_conflict": 6856,
-        "semantic_fingerprint_changed": 74,
+        "package_conflict": 11184,
+        "semantic_fingerprint_changed": 91,
         "list_price_out_of_range": 79,
         "meat_price_out_of_range": 5,
         "meat_unit_not_exact_1kg": 10,
@@ -400,53 +478,53 @@
         "source_variant_conflict": 2,
         "source_peer_content_conflict": 2
       },
-      "exceptionsCount": 7032,
+      "exceptionsCount": 11377,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-Y/part-000001.ndjson",
-          "records": 7032,
-          "bytes": 749465,
-          "sha256": "bf8c81953be1eb98c28b217c23eca00c4b4eca54aec3d2635f7f99fd73cdddab"
+          "records": 11377,
+          "bytes": 1218937,
+          "sha256": "d4c290743e72919a0addebb3654451fe4ff7b5dbb6e2b5e3aa429cbd2e3361fa"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-L": {
-      "records": 175604,
-      "quoteEligible": 173604,
-      "quarantined": 2000,
-      "needsMeaningReview": 101947,
+      "records": 180498,
+      "quoteEligible": 175163,
+      "quarantined": 5335,
+      "needsMeaningReview": 105428,
       "byReason": {
-        "semantic_fingerprint_changed": 312,
-        "package_conflict": 1482,
+        "semantic_fingerprint_changed": 329,
+        "package_conflict": 4800,
+        "list_price_out_of_range": 129,
         "meat_unit_not_exact_1kg": 43,
-        "list_price_out_of_range": 128,
         "meat_price_out_of_range": 17,
         "source_content_dimension_review": 3,
         "source_length_dimension_review": 3,
         "source_variant_conflict": 3,
         "source_peer_content_conflict": 3,
-        "retail_water_capacity_review": 6
+        "retail_water_capacity_review": 5
       },
-      "exceptionsCount": 2000,
+      "exceptionsCount": 5335,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-L/part-000001.ndjson",
-          "records": 2000,
-          "bytes": 221556,
-          "sha256": "d772dc5db141154e97b8c0716860e094b6ac0ee0e67462bbbdd995ef975b1e67"
+          "records": 5335,
+          "bytes": 581930,
+          "sha256": "2f67be8b59b0b4351ec67c9c4053c8f429fc13fafc1ac7724fb0fa12ecc81672"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-F": {
-      "records": 48203,
-      "quoteEligible": 42844,
-      "quarantined": 5359,
-      "needsMeaningReview": 29326,
+      "records": 50285,
+      "quoteEligible": 43367,
+      "quarantined": 6918,
+      "needsMeaningReview": 30894,
       "byReason": {
-        "package_conflict": 5224,
-        "semantic_fingerprint_changed": 62,
+        "package_conflict": 6778,
+        "semantic_fingerprint_changed": 67,
         "meat_unit_not_exact_1kg": 23,
         "list_price_out_of_range": 40,
         "meat_price_out_of_range": 6,
@@ -455,133 +533,133 @@
         "source_variant_conflict": 1,
         "source_peer_content_conflict": 1
       },
-      "exceptionsCount": 5359,
+      "exceptionsCount": 6918,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-F/part-000001.ndjson",
-          "records": 5359,
-          "bytes": 570709,
-          "sha256": "76e99c547f5af0f65c4882642e7c8b77b85958bb665624b4e202b876de9d58a8"
+          "records": 6918,
+          "bytes": 739124,
+          "sha256": "27d7694840ad408453ec6824bd25cacf256261d519b18c137c95ac28106dbc53"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-M": {
-      "records": 457624,
-      "quoteEligible": 375551,
-      "quarantined": 82073,
-      "needsMeaningReview": 223193,
+      "records": 459542,
+      "quoteEligible": 376080,
+      "quarantined": 83462,
+      "needsMeaningReview": 224786,
       "byReason": {
-        "package_conflict": 80789,
-        "semantic_fingerprint_changed": 723,
-        "meat_unit_not_exact_1kg": 274,
-        "list_price_out_of_range": 237,
+        "package_conflict": 82165,
+        "semantic_fingerprint_changed": 738,
+        "meat_unit_not_exact_1kg": 269,
+        "list_price_out_of_range": 240,
         "meat_price_out_of_range": 30,
         "source_content_dimension_review": 5,
         "source_length_dimension_review": 5,
         "source_variant_conflict": 5,
         "source_peer_content_conflict": 5
       },
-      "exceptionsCount": 82073,
+      "exceptionsCount": 83462,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-M/part-000001.ndjson",
-          "records": 18842,
-          "bytes": 1999904,
-          "sha256": "da4476ff00d9b27ef9abe2fc15789f0b5dd5cbed5529ae2a4e0f0f22eccfc8f5"
+          "records": 18817,
+          "bytes": 1999914,
+          "sha256": "56e241b0f98a2a85f781484c2fdf77a2ffd9b0a8fa8f692bc8aa0b4696c050db"
         },
         {
           "file": "catalog-audits/AR-M/part-000002.ndjson",
-          "records": 18804,
-          "bytes": 1999973,
-          "sha256": "f7e3f076517747da0075e951826e7146394c6747637621f6125863806ea63efc"
+          "records": 18827,
+          "bytes": 1999984,
+          "sha256": "b8e8c2d763af7ee4b06a09828d6717bc73fb9133d22836e83be453bab28a9e68"
         },
         {
           "file": "catalog-audits/AR-M/part-000003.ndjson",
-          "records": 18857,
-          "bytes": 1999953,
-          "sha256": "5e2ab94563ccb96688acd250fd879f6074062201328885d474a0cd0140d1d4bc"
+          "records": 18833,
+          "bytes": 1999980,
+          "sha256": "73d209b94623d8a78b85936061a01e6e5e0c4f997673c5c4cf77bf9f223c1a97"
         },
         {
           "file": "catalog-audits/AR-M/part-000004.ndjson",
           "records": 18856,
-          "bytes": 1999924,
-          "sha256": "066173b43ef2f03a1def0380cc72f6cb115145ab7369c35f6b37fe3019524f4e"
+          "bytes": 1999960,
+          "sha256": "f4124154ffecd70f790930cece956e01aa45b416bef63b61fc7960dca52408c8"
         },
         {
           "file": "catalog-audits/AR-M/part-000005.ndjson",
-          "records": 6714,
-          "bytes": 726247,
-          "sha256": "8fbd9dc9992bbd6c4fc4f6db709c9b4f1f57ccecad27291db167c3e77b556c7e"
+          "records": 8129,
+          "bytes": 876223,
+          "sha256": "47f54b177aabc4007f3175aad2f3e767ee8fb26d7476f0dac0c4fb736a8c1d14"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-N": {
-      "records": 84253,
-      "quoteEligible": 81430,
-      "quarantined": 2823,
-      "needsMeaningReview": 55221,
+      "records": 93196,
+      "quoteEligible": 84041,
+      "quarantined": 9155,
+      "needsMeaningReview": 61654,
       "byReason": {
-        "package_conflict": 815,
+        "package_conflict": 7113,
+        "semantic_fingerprint_changed": 91,
+        "list_price_out_of_range": 1921,
         "meat_price_out_of_range": 12,
-        "list_price_out_of_range": 1920,
         "meat_unit_not_exact_1kg": 10,
-        "semantic_fingerprint_changed": 58,
         "source_content_dimension_review": 2,
         "source_length_dimension_review": 2,
         "source_variant_conflict": 2,
         "source_peer_content_conflict": 2
       },
-      "exceptionsCount": 2823,
+      "exceptionsCount": 9155,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-N/part-000001.ndjson",
-          "records": 2823,
-          "bytes": 312457,
-          "sha256": "438c99c01915570e81b8a00066bc8c707881280e69fb1f2b6efbfe5e199da2ed"
+          "records": 9155,
+          "bytes": 996710,
+          "sha256": "4eed4c83454925c747f8156b4663612395b89484c690be13ebbbe6ce6121ea6d"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-Q": {
-      "records": 384466,
-      "quoteEligible": 377868,
-      "quarantined": 6598,
-      "needsMeaningReview": 183872,
+      "records": 385422,
+      "quoteEligible": 378811,
+      "quarantined": 6611,
+      "needsMeaningReview": 184121,
       "byReason": {
-        "package_conflict": 5108,
+        "package_conflict": 5124,
         "semantic_fingerprint_changed": 1295,
-        "meat_unit_not_exact_1kg": 66,
         "list_price_out_of_range": 88,
         "meat_price_out_of_range": 7,
+        "meat_unit_not_exact_1kg": 62,
         "source_content_dimension_review": 2,
         "source_length_dimension_review": 2,
         "source_variant_conflict": 2,
         "source_peer_content_conflict": 2,
-        "retail_water_capacity_review": 26
+        "retail_water_capacity_review": 27
       },
-      "exceptionsCount": 6598,
+      "exceptionsCount": 6611,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-Q/part-000001.ndjson",
-          "records": 6598,
-          "bytes": 724639,
-          "sha256": "4100db27565b6f299b20e67a40d3a7e5be57c6c1545e7018f16b21f96e38f94a"
+          "records": 6611,
+          "bytes": 726004,
+          "sha256": "83efd575783672f33566649cfb8468f8e1f0d17622dc177839ff76f63b48bc4c"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-R": {
-      "records": 441466,
-      "quoteEligible": 430538,
-      "quarantined": 10928,
-      "needsMeaningReview": 225859,
+      "records": 442198,
+      "quoteEligible": 430541,
+      "quarantined": 11657,
+      "needsMeaningReview": 226719,
       "byReason": {
-        "semantic_fingerprint_changed": 1314,
-        "package_conflict": 9352,
+        "semantic_fingerprint_changed": 1312,
+        "package_conflict": 10070,
         "list_price_out_of_range": 163,
-        "meat_unit_not_exact_1kg": 46,
+        "meat_unit_not_exact_1kg": 59,
         "meat_price_out_of_range": 12,
         "source_content_dimension_review": 4,
         "source_length_dimension_review": 4,
@@ -589,27 +667,27 @@
         "source_peer_content_conflict": 4,
         "retail_water_capacity_review": 25
       },
-      "exceptionsCount": 10928,
+      "exceptionsCount": 11657,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-R/part-000001.ndjson",
-          "records": 10928,
-          "bytes": 1183087,
-          "sha256": "fec6307f3e3f56347f1d9f08bd65df0ed9a4dc8e0a60f8826b47a7c1c094a17a"
+          "records": 11657,
+          "bytes": 1261958,
+          "sha256": "c3329eeaca5fde36236479ab34b11c2b2df71ce84d4d740aadd785439ac66b8d"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-A": {
-      "records": 326985,
-      "quoteEligible": 298950,
-      "quarantined": 28035,
-      "needsMeaningReview": 179216,
+      "records": 332238,
+      "quoteEligible": 300834,
+      "quarantined": 31404,
+      "needsMeaningReview": 183076,
       "byReason": {
-        "package_conflict": 26292,
-        "list_price_out_of_range": 378,
-        "semantic_fingerprint_changed": 1208,
-        "meat_unit_not_exact_1kg": 128,
+        "package_conflict": 29709,
+        "list_price_out_of_range": 354,
+        "semantic_fingerprint_changed": 1176,
+        "meat_unit_not_exact_1kg": 136,
         "meat_price_out_of_range": 12,
         "source_content_dimension_review": 4,
         "source_length_dimension_review": 4,
@@ -617,32 +695,32 @@
         "source_peer_content_conflict": 4,
         "retail_water_capacity_review": 1
       },
-      "exceptionsCount": 28035,
+      "exceptionsCount": 31404,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-A/part-000001.ndjson",
-          "records": 18694,
-          "bytes": 1999916,
-          "sha256": "6a8ebc6452b354e9b0520c66449d91207a6faa70719187226c581d6b5a975f73"
+          "records": 18626,
+          "bytes": 1999977,
+          "sha256": "27cb1696cba23abfd3e827388702bb947e54b0d11743b50c19122e22fa5233bc"
         },
         {
           "file": "catalog-audits/AR-A/part-000002.ndjson",
-          "records": 9341,
-          "bytes": 997348,
-          "sha256": "fa3f9f2911775d2d1ee4cb4719e34f5fe7ed7df0510f742b2e36762eec46c9e9"
+          "records": 12778,
+          "bytes": 1360616,
+          "sha256": "493805954c492adb79e0ab954a8fe96123f2fc35140aeb972a808f56d5fe8fa2"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-J": {
-      "records": 139276,
-      "quoteEligible": 122251,
-      "quarantined": 17025,
-      "needsMeaningReview": 86781,
+      "records": 139324,
+      "quoteEligible": 122312,
+      "quarantined": 17012,
+      "needsMeaningReview": 86905,
       "byReason": {
         "list_price_out_of_range": 126,
-        "package_conflict": 16679,
-        "semantic_fingerprint_changed": 156,
+        "package_conflict": 16667,
+        "semantic_fingerprint_changed": 155,
         "meat_unit_not_exact_1kg": 33,
         "meat_price_out_of_range": 18,
         "source_content_dimension_review": 3,
@@ -651,103 +729,103 @@
         "source_peer_content_conflict": 3,
         "retail_water_capacity_review": 1
       },
-      "exceptionsCount": 17025,
+      "exceptionsCount": 17012,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-J/part-000001.ndjson",
-          "records": 17025,
-          "bytes": 1811886,
-          "sha256": "efb7b8f77394a097cfe35206fa9f62060db13f4ee5a17401270f7b8aafd155ad"
+          "records": 17012,
+          "bytes": 1810487,
+          "sha256": "d7b798c52da45fa9711ccf915e13039dd92cb0b8c6ea052be7ecfb2c3e348480"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-D": {
-      "records": 97578,
-      "quoteEligible": 90212,
-      "quarantined": 7366,
-      "needsMeaningReview": 61164,
+      "records": 107042,
+      "quoteEligible": 92621,
+      "quarantined": 14421,
+      "needsMeaningReview": 68205,
       "byReason": {
-        "package_conflict": 7102,
-        "semantic_fingerprint_changed": 106,
-        "meat_unit_not_exact_1kg": 54,
-        "list_price_out_of_range": 84,
+        "package_conflict": 14105,
+        "semantic_fingerprint_changed": 151,
+        "list_price_out_of_range": 88,
+        "meat_unit_not_exact_1kg": 57,
         "meat_price_out_of_range": 12,
         "source_content_dimension_review": 2,
         "source_length_dimension_review": 2,
         "source_variant_conflict": 2,
         "source_peer_content_conflict": 2
       },
-      "exceptionsCount": 7366,
+      "exceptionsCount": 14421,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-D/part-000001.ndjson",
-          "records": 7366,
-          "bytes": 786057,
-          "sha256": "2ce7ec241b93b05c1474d4293d0185aafcdfa86d96b32103bc2b20d0925bf088"
+          "records": 14421,
+          "bytes": 1546764,
+          "sha256": "5118053ab1d3add6df9b8985ee53ef04862f7211583803fdf5e6cd36a317466f"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-Z": {
-      "records": 185636,
-      "quoteEligible": 184022,
-      "quarantined": 1614,
-      "needsMeaningReview": 56246,
+      "records": 186213,
+      "quoteEligible": 184589,
+      "quarantined": 1624,
+      "needsMeaningReview": 56406,
       "byReason": {
         "semantic_fingerprint_changed": 278,
-        "meat_unit_not_exact_1kg": 53,
-        "package_conflict": 1252,
+        "meat_unit_not_exact_1kg": 54,
+        "package_conflict": 1261,
         "list_price_out_of_range": 5,
         "retail_water_capacity_review": 26
       },
-      "exceptionsCount": 1614,
+      "exceptionsCount": 1624,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-Z/part-000001.ndjson",
-          "records": 1614,
-          "bytes": 175299,
-          "sha256": "219380b14b8a8b756c60c52087f724e04f0a5ee22e67b36e5ae7867d7f44b394"
+          "records": 1624,
+          "bytes": 176370,
+          "sha256": "4ef63c8280b7e7f5067d0835e1dc7af9c124045937ac5de5725d11cf6623c22f"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-S": {
-      "records": 319019,
-      "quoteEligible": 308243,
-      "quarantined": 10776,
-      "needsMeaningReview": 132876,
+      "records": 322869,
+      "quoteEligible": 309207,
+      "quarantined": 13662,
+      "needsMeaningReview": 136054,
       "byReason": {
-        "package_conflict": 9232,
-        "semantic_fingerprint_changed": 1164,
-        "meat_price_out_of_range": 12,
-        "meat_unit_not_exact_1kg": 210,
-        "list_price_out_of_range": 148,
+        "package_conflict": 12132,
+        "semantic_fingerprint_changed": 1167,
+        "meat_unit_not_exact_1kg": 202,
+        "meat_price_out_of_range": 13,
+        "list_price_out_of_range": 139,
         "source_content_dimension_review": 1,
         "source_length_dimension_review": 1,
         "source_variant_conflict": 1,
         "source_peer_content_conflict": 1,
-        "retail_water_capacity_review": 6
+        "retail_water_capacity_review": 5
       },
-      "exceptionsCount": 10776,
+      "exceptionsCount": 13662,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-S/part-000001.ndjson",
-          "records": 10776,
-          "bytes": 1167887,
-          "sha256": "3d1be3ecc6e9014de658b2444a939c9210e70ecd6af2bb036b583fa60c8becfb"
+          "records": 13662,
+          "bytes": 1479469,
+          "sha256": "edda8456dae96fe97d0cb318f0d71cef3bf8cf3c1edef46df5a9f8b02d5b64e0"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-G": {
-      "records": 79161,
-      "quoteEligible": 71779,
-      "quarantined": 7382,
-      "needsMeaningReview": 52968,
+      "records": 83896,
+      "quoteEligible": 73165,
+      "quarantined": 10731,
+      "needsMeaningReview": 56742,
       "byReason": {
-        "package_conflict": 7191,
-        "semantic_fingerprint_changed": 88,
+        "package_conflict": 10537,
+        "semantic_fingerprint_changed": 91,
         "meat_price_out_of_range": 6,
         "list_price_out_of_range": 78,
         "meat_unit_not_exact_1kg": 10,
@@ -757,50 +835,50 @@
         "source_peer_content_conflict": 2,
         "retail_water_capacity_review": 1
       },
-      "exceptionsCount": 7382,
+      "exceptionsCount": 10731,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-G/part-000001.ndjson",
-          "records": 7382,
-          "bytes": 784309,
-          "sha256": "941f22dea5c9464a31baa73a91a5c44c512f1614098edbbe04d0a2c1fa4ca508"
+          "records": 10731,
+          "bytes": 1146118,
+          "sha256": "bc482bb71528cdba7e5d4d3967c2d43765e0b47b30040091a371063a23bfa584"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-V": {
-      "records": 94191,
-      "quoteEligible": 93478,
-      "quarantined": 713,
-      "needsMeaningReview": 29873,
+      "records": 94377,
+      "quoteEligible": 93663,
+      "quarantined": 714,
+      "needsMeaningReview": 29970,
       "byReason": {
-        "semantic_fingerprint_changed": 141,
+        "semantic_fingerprint_changed": 140,
         "meat_unit_not_exact_1kg": 35,
-        "package_conflict": 518,
+        "package_conflict": 520,
         "list_price_out_of_range": 9,
         "retail_water_capacity_review": 10
       },
-      "exceptionsCount": 713,
+      "exceptionsCount": 714,
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-V/part-000001.ndjson",
-          "records": 713,
-          "bytes": 78028,
-          "sha256": "f0447ee83f6b9486de95f6741a9bdd08051f74e7ad56bdd378c007fe1b18fb6b"
+          "records": 714,
+          "bytes": 78124,
+          "sha256": "f385700a02a35fd031ac956e5ca5c6fc3074cc0c1efb69d8976f336894be5af3"
         }
       ],
       "exceptionsStoredInParts": true
     },
     "AR-T": {
-      "records": 254538,
-      "quoteEligible": 225633,
+      "records": 254673,
+      "quoteEligible": 225768,
       "quarantined": 28905,
-      "needsMeaningReview": 153557,
+      "needsMeaningReview": 153762,
       "byReason": {
-        "package_conflict": 28252,
-        "semantic_fingerprint_changed": 330,
+        "package_conflict": 28251,
+        "semantic_fingerprint_changed": 329,
         "list_price_out_of_range": 203,
-        "meat_unit_not_exact_1kg": 83,
+        "meat_unit_not_exact_1kg": 85,
         "meat_price_out_of_range": 15,
         "source_content_dimension_review": 5,
         "source_length_dimension_review": 5,
@@ -812,15 +890,15 @@
       "exceptionParts": [
         {
           "file": "catalog-audits/AR-T/part-000001.ndjson",
-          "records": 18873,
-          "bytes": 1999923,
-          "sha256": "ba4e82d02a603efeff76739ae0f160fd8de788201243a8cbbc0e6c54fa9a17d7"
+          "records": 18918,
+          "bytes": 1999972,
+          "sha256": "9782057049f5aa6494bc0581786c5dd9aa19ec5f16fcce65b09f7ed2a94fc08d"
         },
         {
           "file": "catalog-audits/AR-T/part-000002.ndjson",
-          "records": 10032,
-          "bytes": 1070290,
-          "sha256": "95b72829cda854b6d00418dd610a0e7d53016fe6dc94e7ac892502d3f2c11649"
+          "records": 9987,
+          "bytes": 1070228,
+          "sha256": "cb1f28c8b6c7ae6317dbeabbc348b6d8ca264f2be6b1c2d95a3be4d21aed2466"
         }
       ],
       "exceptionsStoredInParts": true
