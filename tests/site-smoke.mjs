@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {randomUUID} from 'node:crypto';
 import {readFile,writeFile} from 'node:fs/promises';
 import {normalize,distanceKm} from '../price-safety.mjs';
 import {barcodeIdentity} from '../product-identity.mjs';
@@ -20,6 +21,10 @@ async function profile(label){
 }
 const a=await profile('Prueba técnica de publicación A'),b=await profile('Prueba técnica de publicación B');
 async function request(path,body,cookie=a){
+ // Una operación nueva recibe su propio UUID. Un reintento conserva el que ya trae.
+ if(path==='/api/pantry' && body!==undefined){
+  body={...body,requestId:body.requestId??randomUUID()};
+ }
  const r=await fetch(origin+path,{method:body===undefined?'GET':'POST',headers:{origin,cookie,authorization:`Bearer ${token}`,'content-type':'application/json'},...(body===undefined?{}:{body:JSON.stringify(body)}),redirect:'error',signal:AbortSignal.timeout(45000)});
  const d=await r.json();return {status:r.status,body:d};
 }
