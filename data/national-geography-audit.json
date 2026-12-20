@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-20T00:15:45.695Z",
+  "checkedAt": "2026-12-20T21:10:18.661Z",
   "source": "https://infra.datos.gob.ar/georef/provincias.geojson",
   "snapshotSha256": "b086852064c26813d9f607c82c91b4e74e18ea83fd21993ddedd473cf8495af5",
-  "rejectedCount": 54,
+  "rejectedCount": 53,
   "rejected": [
     {
       "externalId": "10|4|504",
@@ -101,14 +101,6 @@
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
-      "externalId": "10|3|224",
-      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
-      "locality": "Córdoba",
-      "latitude": -31.431692,
-      "longitude": -64.191582,
-      "reason": "coordinates_do_not_confirm_declared_province"
-    },
-    {
       "externalId": "10|3|280",
       "declaredProvince": "Ciudad Autónoma de Buenos Aires",
       "locality": "Córdoba",
@@ -130,6 +122,14 @@
       "locality": "Córdoba",
       "latitude": -30.982034,
       "longitude": -64.491897,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
+      "externalId": "10|3|224",
+      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
+      "locality": "Córdoba",
+      "latitude": -31.431692,
+      "longitude": -64.191582,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
@@ -354,14 +354,6 @@
       "locality": "La Pampa",
       "latitude": -36.610397,
       "longitude": -64.281612,
-      "reason": "coordinates_do_not_confirm_declared_province"
-    },
-    {
-      "externalId": "12|1|49",
-      "declaredProvince": "Buenos Aires",
-      "locality": "Mar De Ajo",
-      "latitude": -36.7214462,
-      "longitude": -56.6768593,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
