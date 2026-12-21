@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T20:42:33.039Z",
+  "checkedAt": "2026-12-21T00:35:10.791Z",
   "status": "official_original_integrity_checked",
   "sourceType": "official_original",
   "authenticity": "official_https_download",
@@ -11,8 +11,8 @@
   "phase": "complete",
   "metadata": {
     "url": "https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios",
-    "startedAt": "2026-12-20T20:42:33.039Z",
-    "fetchedAt": "2026-12-20T20:42:34.199Z",
+    "startedAt": "2026-12-21T00:35:10.791Z",
+    "fetchedAt": "2026-12-21T00:35:11.778Z",
     "bytes": 11378,
     "sha256": "11a63353181f22be50a65674d1f702539f76dea106518ec360720638343ba841",
     "status": 200,
@@ -43,19 +43,19 @@
   },
   "download": {
     "url": "https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/f8e75128-515a-436e-bf8d-5c63a62f2005/download/sepa_domingo.zip",
-    "startedAt": "2026-12-20T20:42:34.207Z",
-    "fetchedAt": "2026-12-20T20:42:57.398Z",
+    "startedAt": "2026-12-21T00:35:11.784Z",
+    "fetchedAt": "2026-12-21T00:35:27.470Z",
     "bytes": 325811423,
     "sha256": "c102a2abdaed23359ebc7a6b4210eed3e8ae2131fed7f50b0fc2da3bb79cbc45",
     "status": 200,
     "etag": "\"1797783536.31-325811423\"",
     "lastModified": "Sun, 20 Dec 2026 16:18:56 GMT"
   },
-  "downloadedAt": "2026-12-20T20:42:57.398Z",
+  "downloadedAt": "2026-12-21T00:35:27.470Z",
   "metadataAfter": {
     "url": "https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios",
-    "startedAt": "2026-12-20T20:42:57.399Z",
-    "fetchedAt": "2026-12-20T20:42:57.644Z",
+    "startedAt": "2026-12-21T00:35:27.475Z",
+    "fetchedAt": "2026-12-21T00:35:27.672Z",
     "bytes": 11378,
     "sha256": "11a63353181f22be50a65674d1f702539f76dea106518ec360720638343ba841",
     "status": 200,
@@ -308,7 +308,7 @@
     "attempts": [
       {
         "source": "official",
-        "startedAt": "2026-12-20T20:42:33.038Z",
+        "startedAt": "2026-12-21T00:35:10.791Z",
         "status": "official_original_integrity_checked",
         "sourceModified": "2026-12-20T16:18:55.834Z"
       }
