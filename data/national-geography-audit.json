@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T00:03:54.852Z",
+  "checkedAt": "2026-12-22T22:35:18.351Z",
   "source": "https://infra.datos.gob.ar/georef/provincias.geojson",
   "snapshotSha256": "b086852064c26813d9f607c82c91b4e74e18ea83fd21993ddedd473cf8495af5",
   "rejectedCount": 53,
@@ -93,6 +93,14 @@
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
+      "externalId": "10|3|867",
+      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
+      "locality": "Córdoba",
+      "latitude": -31.090725,
+      "longitude": -64.48531,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
       "externalId": "10|3|876",
       "declaredProvince": "Ciudad Autónoma de Buenos Aires",
       "locality": "Córdoba",
@@ -149,19 +157,19 @@
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
-      "externalId": "10|3|872",
-      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
-      "locality": "Córdoba",
-      "latitude": -31.167561,
-      "longitude": -64.31945,
-      "reason": "coordinates_do_not_confirm_declared_province"
-    },
-    {
       "externalId": "10|3|222",
       "declaredProvince": "Ciudad Autónoma de Buenos Aires",
       "locality": "Córdoba",
       "latitude": -31.423396,
       "longitude": -64.179534,
+      "reason": "coordinates_do_not_confirm_declared_province"
+    },
+    {
+      "externalId": "10|3|872",
+      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
+      "locality": "Córdoba",
+      "latitude": -31.167561,
+      "longitude": -64.31945,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
@@ -202,14 +210,6 @@
       "locality": "Córdoba",
       "latitude": -31.389247,
       "longitude": -64.215564,
-      "reason": "coordinates_do_not_confirm_declared_province"
-    },
-    {
-      "externalId": "10|3|867",
-      "declaredProvince": "Ciudad Autónoma de Buenos Aires",
-      "locality": "Córdoba",
-      "latitude": -31.090725,
-      "longitude": -64.48531,
       "reason": "coordinates_do_not_confirm_declared_province"
     },
     {
