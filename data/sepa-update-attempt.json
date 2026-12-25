@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T22:49:29.288Z",
+  "checkedAt": "2026-12-25T22:44:29.787Z",
   "outcome": "success",
   "status": "replica_integrity_checked",
   "sourceType": "replica",
@@ -12,24 +12,24 @@
     "attempts": [
       {
         "source": "official",
-        "startedAt": "2026-12-24T22:06:40.392Z",
+        "startedAt": "2026-12-25T22:06:09.019Z",
         "status": "failed",
-        "error": "SEPA por IPv4: Command failed: curl --ipv4 --fail --silent --show-error --proto =https --connect-timeout 20 --max-time 30 --max-filesize 10000000 --header Accept-Encoding: identity --output /home/runner/work/_temp/sepa-originals/acquisition-WpMqkG/metadata-before.json.partial --dump-header /home/runner/work/_temp/sepa-originals/acquisition-WpMqkG/metadata-before.json.headers --write-out %{http_code}\n%{url_effective}\n https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios\ncurl: (28) Connection timed out after 20002 milliseconds\n; conexión inicial: UND_ERR_CONNECT_TIMEOUT",
+        "error": "SEPA por IPv4: Command failed: curl --ipv4 --fail --silent --show-error --proto =https --connect-timeout 20 --max-time 30 --max-filesize 10000000 --header Accept-Encoding: identity --output /home/runner/work/_temp/sepa-originals/acquisition-Ktv3ZC/metadata-before.json.partial --dump-header /home/runner/work/_temp/sepa-originals/acquisition-Ktv3ZC/metadata-before.json.headers --write-out %{http_code}\n%{url_effective}\n https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios\ncurl: (28) Connection timed out after 20002 milliseconds\n; conexión inicial: UND_ERR_CONNECT_TIMEOUT",
         "phase": "official_metadata_before",
         "http": null
       },
       {
         "source": "official-daily",
-        "startedAt": "2026-12-24T22:07:10.934Z",
+        "startedAt": "2026-12-25T22:06:39.554Z",
         "status": "failed",
-        "error": "SEPA por IPv4: Command failed: curl --ipv4 --fail --silent --show-error --proto =https --connect-timeout 20 --max-time 1200 --max-filesize 4294967296 --header Accept-Encoding: identity --output /home/runner/work/_temp/sepa-originals/daily-acquisition-8PIWhj/original.zip.partial --dump-header /home/runner/work/_temp/sepa-originals/daily-acquisition-8PIWhj/original.zip.headers --write-out %{http_code}\n%{url_effective}\n https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/d076720f-a7f0-4af8-b1d6-1b99d5a90c14/download/sepa_jueves.zip\ncurl: (28) Connection timed out after 20002 milliseconds\n; conexión inicial: UND_ERR_CONNECT_TIMEOUT",
+        "error": "SEPA por IPv4: Command failed: curl --ipv4 --fail --silent --show-error --proto =https --connect-timeout 20 --max-time 1200 --max-filesize 4294967296 --header Accept-Encoding: identity --output /home/runner/work/_temp/sepa-originals/daily-acquisition-B5gUZS/original.zip.partial --dump-header /home/runner/work/_temp/sepa-originals/daily-acquisition-B5gUZS/original.zip.headers --write-out %{http_code}\n%{url_effective}\n https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/91bc072a-4726-44a1-85ec-4a8467aad27e/download/sepa_viernes.zip\ncurl: (28) Connection timed out after 20002 milliseconds\n; conexión inicial: UND_ERR_CONNECT_TIMEOUT",
         "phase": "official_daily_archive",
         "sourceModified": null,
         "http": null
       },
       {
         "source": "replica",
-        "startedAt": "2026-12-24T22:07:41.440Z",
+        "startedAt": "2026-12-25T22:07:10.059Z",
         "status": "replica_integrity_checked",
         "sourceModified": "2026-12-23T16:19:00.078Z"
       }
