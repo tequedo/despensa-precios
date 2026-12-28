@@ -1,28 +1,28 @@
 {
-  "checkedAt": "2026-12-25T22:43:57.148Z",
-  "success": true,
+  "checkedAt": "2026-12-28T13:57:16.958Z",
+  "success": false,
   "checks": [
     {
       "label": "EAN Natura 1.5 L",
-      "generation": "2026-12-25T22:06:09.019Z",
-      "quotes": 11,
+      "generation": "2026-12-28T12:04:11.548Z",
+      "quotes": 10,
       "pricesDatesCodesAndPhysicalBranchesMatch": true
     },
     {
       "label": "ChangoMás · Rawson San Juan",
-      "generation": "2026-12-25T22:06:09.019Z",
+      "generation": "2026-12-28T12:04:11.548Z",
       "quotes": 1,
       "pricesDatesCodesAndPhysicalBranchesMatch": true
     },
     {
       "label": "ChangoMás · San Juan",
-      "generation": "2026-12-25T22:06:09.019Z",
+      "generation": "2026-12-28T12:04:11.548Z",
       "quotes": 1,
       "pricesDatesCodesAndPhysicalBranchesMatch": true
     },
     {
       "label": "ChangoMás · San Juan Norte",
-      "generation": "2026-12-25T22:06:09.019Z",
+      "generation": "2026-12-28T12:04:11.548Z",
       "quotes": 1,
       "pricesDatesCodesAndPhysicalBranchesMatch": true
     },
@@ -33,21 +33,20 @@
     },
     {
       "label": "Código interno de La Anónima",
-      "generation": "2026-12-25T22:06:09.019Z",
+      "generation": "2026-12-28T12:04:11.548Z",
       "quotes": 1,
       "pricesDatesCodesAndPhysicalBranchesMatch": true
     },
     {
       "label": "CABA: lectura de precios vigentes",
-      "generation": "2026-12-25T22:06:09.019Z",
-      "quotes": 1,
-      "pricesDatesCodesAndPhysicalBranchesMatch": true
-    },
-    {
-      "label": "Fecha interna de Deheza",
-      "generation": "2026-12-25T22:06:09.019Z",
+      "generation": "2026-12-28T12:04:11.548Z",
       "quotes": 1,
       "pricesDatesCodesAndPhysicalBranchesMatch": true
     }
-  ]
+  ],
+  "error": "Preparación del catálogo: HTTP 503.",
+  "failure": {
+    "kind": "server",
+    "status": 503
+  }
 }
