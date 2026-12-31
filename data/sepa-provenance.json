@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T22:53:13.536Z",
+  "checkedAt": "2026-12-31T22:47:53.111Z",
   "status": "replica_integrity_checked",
   "sourceType": "replica",
   "originalComparison": {
@@ -39,16 +39,16 @@
   "metadata": {
     "url": "https://raw.githubusercontent.com/catdevnull/sepa-precios-metadata/main/dataset-info.json",
     "sha256": "e5155bb0bbd20665c4170a51ea9cef099125794c7c3fbfec939da1e5104df937",
-    "fetchedAt": "2026-12-30T22:53:13.836Z",
+    "fetchedAt": "2026-12-31T22:47:53.260Z",
     "etag": "W/\"2096b407f1b19af52821fe6ad11f3535529dac23e424b502d4d8e22a13699fcc\""
   },
   "index": {
     "url": "https://raw.githubusercontent.com/catdevnull/sepa-precios-metadata/main/index.json",
     "sha256": "56917ef5db3f3c06c90d8c5ebac14288e34d28e9b4ab55c092ff9fd2b62310ba",
-    "fetchedAt": "2026-12-30T22:53:13.965Z",
+    "fetchedAt": "2026-12-31T22:47:53.348Z",
     "etag": "W/\"8dcf8a716d83c109f0245d05e24ddf219f06e5357fcd979acca3d267eb3aab45\""
   },
-  "downloadedAt": "2026-12-30T22:53:17.634Z",
+  "downloadedAt": "2026-12-31T22:47:57.575Z",
   "archive": {
     "bytes": 63657617,
     "sha256": "bc8bbebc6e4b919b77a399cb9a8bbefb709aff2992d63a56fd4ff853b8aeb524",
@@ -297,36 +297,24 @@
     "attempts": [
       {
         "source": "official",
-        "startedAt": "2026-12-30T22:53:11.964Z",
+        "startedAt": "2026-12-31T22:46:52.064Z",
         "status": "failed",
-        "error": "Descarga SEPA: HTTP 403 (datos.produccion.gob.ar)",
+        "error": "SEPA por IPv4: Command failed: curl --ipv4 --fail --silent --show-error --proto =https --connect-timeout 20 --max-time 30 --max-filesize 10000000 --header Accept-Encoding: identity --output /home/runner/work/_temp/sepa-originals/acquisition-nmM5UW/metadata-before.json.partial --dump-header /home/runner/work/_temp/sepa-originals/acquisition-nmM5UW/metadata-before.json.headers --write-out %{http_code}\n%{url_effective}\n https://datos.produccion.gob.ar/api/3/action/package_show?id=sepa-precios\ncurl: (28) Connection timed out after 20002 milliseconds\n; conexión inicial: UND_ERR_CONNECT_TIMEOUT",
         "phase": "official_metadata_before",
-        "http": {
-          "status": 403,
-          "host": "datos.produccion.gob.ar",
-          "requestId": "40899eb93d97d7eb6a3cd030be4e7215",
-          "protection": "BunkerWeb",
-          "accessDenied": true
-        }
+        "http": null
       },
       {
         "source": "official-daily",
-        "startedAt": "2026-12-30T22:53:13.301Z",
+        "startedAt": "2026-12-31T22:47:22.606Z",
         "status": "failed",
-        "error": "Descarga SEPA: HTTP 403 (datos.produccion.gob.ar)",
+        "error": "SEPA por IPv4: Command failed: curl --ipv4 --fail --silent --show-error --proto =https --connect-timeout 20 --max-time 1200 --max-filesize 4294967296 --header Accept-Encoding: identity --output /home/runner/work/_temp/sepa-originals/daily-acquisition-zXrchp/original.zip.partial --dump-header /home/runner/work/_temp/sepa-originals/daily-acquisition-zXrchp/original.zip.headers --write-out %{http_code}\n%{url_effective}\n https://datos.produccion.gob.ar/dataset/6f47ec76-d1ce-4e34-a7e1-621fe9b1d0b5/resource/d076720f-a7f0-4af8-b1d6-1b99d5a90c14/download/sepa_jueves.zip\ncurl: (28) Connection timed out after 20002 milliseconds\n; conexión inicial: UND_ERR_CONNECT_TIMEOUT",
         "phase": "official_daily_archive",
         "sourceModified": null,
-        "http": {
-          "status": 403,
-          "host": "datos.produccion.gob.ar",
-          "requestId": "76a447a9a91e5da94dddb32a191fc96c",
-          "protection": "BunkerWeb",
-          "accessDenied": true
-        }
+        "http": null
       },
       {
         "source": "replica",
-        "startedAt": "2026-12-30T22:53:13.535Z",
+        "startedAt": "2026-12-31T22:47:53.111Z",
         "status": "replica_integrity_checked",
         "sourceModified": "2026-12-30T16:18:59.173Z"
       }
