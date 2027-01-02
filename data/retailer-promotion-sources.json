@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T23:32:13.786Z",
+  "generatedAt": "2027-01-02T18:33:48.619Z",
   "scope": "San Juan",
   "sources": [
     {
       "retailer": "Vea",
       "url": "https://www.vea.com.ar/ofertas-y-catalogo",
-      "checkedAt": "2027-01-01T23:31:08.102Z",
+      "checkedAt": "2027-01-02T18:33:27.890Z",
       "reachable": true,
       "rendered": false,
       "sepaPromotions": 0,
@@ -18,7 +18,7 @@
     {
       "retailer": "ChangoMás",
       "url": "https://www.masonline.com.ar/3195?map=productClusterIds",
-      "checkedAt": "2027-01-01T23:31:10.351Z",
+      "checkedAt": "2027-01-02T18:33:29.841Z",
       "reachable": true,
       "rendered": false,
       "sepaPromotions": 0,
@@ -31,9 +31,9 @@
     {
       "retailer": "La Anónima",
       "url": "https://www.laanonima.com.ar/empresa/catalogos",
-      "checkedAt": "2027-01-01T23:31:12.250Z",
+      "checkedAt": "2027-01-02T18:33:30.816Z",
       "reachable": false,
-      "sepaPromotions": 1941,
+      "sepaPromotions": 0,
       "corroboratedPromotions": 0,
       "status": "unavailable",
       "error": "La página pública se abrió, pero no devolvió contenido utilizable."
@@ -41,17 +41,20 @@
     {
       "retailer": "Carrefour",
       "url": "https://www.carrefour.com.ar/promociones",
-      "checkedAt": "2027-01-01T23:31:57.307Z",
-      "reachable": false,
-      "sepaPromotions": 472,
+      "checkedAt": "2027-01-02T18:33:35.622Z",
+      "reachable": true,
+      "rendered": true,
+      "sepaPromotions": 0,
       "corroboratedPromotions": 0,
-      "status": "unavailable",
-      "error": "La página pública se abrió, pero no devolvió contenido utilizable."
+      "activeWindows": [],
+      "mentionsSanJuan": false,
+      "nationwide": true,
+      "status": "reachable_without_complete_scoped_evidence"
     },
     {
       "retailer": "Jumbo",
       "url": "https://www.jumbo.com.ar/ofertas-y-catalogo",
-      "checkedAt": "2027-01-01T23:31:59.794Z",
+      "checkedAt": "2027-01-02T18:33:36.125Z",
       "reachable": true,
       "rendered": false,
       "sepaPromotions": 0,
@@ -64,7 +67,7 @@
     {
       "retailer": "Disco",
       "url": "https://www.disco.com.ar/ofertas-y-catalogo",
-      "checkedAt": "2027-01-01T23:32:00.691Z",
+      "checkedAt": "2027-01-02T18:33:36.657Z",
       "reachable": true,
       "rendered": false,
       "sepaPromotions": 0,
@@ -77,7 +80,7 @@
     {
       "retailer": "DIA",
       "url": "https://diaonline.supermercadosdia.com.ar/",
-      "checkedAt": "2027-01-01T23:32:01.021Z",
+      "checkedAt": "2027-01-02T18:33:36.904Z",
       "reachable": true,
       "rendered": false,
       "sepaPromotions": 0,
@@ -90,7 +93,7 @@
     {
       "retailer": "Coto",
       "url": "https://www.coto.com.ar/hoy/",
-      "checkedAt": "2027-01-01T23:32:11.269Z",
+      "checkedAt": "2027-01-02T18:33:47.122Z",
       "reachable": false,
       "sepaPromotions": 0,
       "corroboratedPromotions": 0,
@@ -100,7 +103,7 @@
     {
       "retailer": "Hiper Libertad",
       "url": "https://www.hiperlibertad.com.ar/oferta",
-      "checkedAt": "2027-01-01T23:32:11.625Z",
+      "checkedAt": "2027-01-02T18:33:47.315Z",
       "reachable": false,
       "sepaPromotions": 0,
       "corroboratedPromotions": 0,
@@ -110,7 +113,7 @@
     {
       "retailer": "Átomo",
       "url": "https://atomoconviene.com/atomo-ecommerce/833-ofertas",
-      "checkedAt": "2027-01-01T23:32:13.786Z",
+      "checkedAt": "2027-01-02T18:33:48.618Z",
       "reachable": true,
       "rendered": false,
       "sepaPromotions": 0,
